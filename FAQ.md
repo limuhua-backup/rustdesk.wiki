@@ -245,7 +245,7 @@ or
 
 https://github.com/rustdesk/rustdesk/wiki/Headless-Linux-Support
 
-# Can not open issue on Mac
+# Can not open issue on Mac/OSX
 https://github.com/rustdesk/rustdesk/discussions/5631#discussioncomment-6943538
 
 # Mac input/record permission
