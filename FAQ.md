@@ -9,7 +9,7 @@ The community releases are free of charge if you wish to self host, no license i
 # Where can I download RustDesk Server?
 You can download RustDesk server from: 
 - https://github.com/rustdesk/rustdesk-server
-- [Docker Hub](https://registry.hub.docker.com/u/rustdesk)
+- - [Docker Hub](https://hub.docker.com/r/rustdesk/rustdesk-server)
 
 # The server is asking me for a license, where can I get one from? 
 Please ensure you have downloaded the newest release of RustDesk server as licenses are no longer required for the community release.
@@ -18,9 +18,9 @@ Some users reported they could not pull latest RustDesk server with docker in so
 https://github.com/rustdesk/rustdesk-server/issues/184
 
 # Config client for self-hosting
-https://rustdesk.com/docs/en/self-host/client/
+https://rustdesk.com/docs/en/self-host/client-configuration/
 
-https://rustdesk.com/docs/en/self-host/hardcode-settings/
+https://rustdesk.com/docs/en/self-host/client-configuration/hardcode-settings/
 
 # What does the server do, why do I need it? 
 - It is primarily used to help your RustDesk clients to find each other. 
@@ -94,7 +94,7 @@ https://github.com/elico/rustdesk-ansible-installer
 
 # About self-hosting setup
 
-- Most users can make it work following the tutorial: https://rustdesk.com/docs/en/self-host/install/
+- Most users can make it work following the tutorial: https://rustdesk.com/docs/en/self-host/rustdesk-server-oss/install/
 - This two videos should be helpful. https://www.youtube.com/watch?v=9nzHm3xGz2I and https://www.youtube.com/watch?v=EeFqj23jxMk. Another one in French: https://www.youtube.com/watch?v=J7t32K5--cM
 - Most questions are about Linux and network, which can be Googled and ChatGPTed.
 - Go to [Discord](https://discord.gg/nDceKgxnkV), there may be some nice users help you. Or search in the discord `welcome` channel, there are many users who have asked similar questions. Whenever, search is your best friend.
@@ -258,5 +258,7 @@ https://www.reddit.com/r/rustdesk/comments/17ajz0x/windows_11_and_remote_desktop
 When you run RustDesk on Windows without installation, you will find the window is freeze when you open system settings, task manager etc. This is classic Windows UAC limitation. You can avoid this by accepting the connection with elevation or requesting elevation from menu of controlling window.
 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/c26acbf5-6b2d-440a-8e24-0266fc8520c4)
+![image](https://github.com/rustdesk/rustdesk/assets/71636191/5a8ed96e-3d2d-4ef0-a4db-023869aa66cf)
+
 
 
