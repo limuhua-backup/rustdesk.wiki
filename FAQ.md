@@ -260,5 +260,9 @@ When you run RustDesk on Windows without installation, you will find the window 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/c26acbf5-6b2d-440a-8e24-0266fc8520c4)
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/5a8ed96e-3d2d-4ef0-a4db-023869aa66cf)
 
+# SELinux on Fedora
+RustDesk can not run correctly on Fedora with default SELinux policy.
+https://rustdesk.com/docs/en/client/linux/selinux/ 
+
 
 
