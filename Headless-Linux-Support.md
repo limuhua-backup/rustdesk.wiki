@@ -47,3 +47,6 @@ https://github.com/rustdesk/rustdesk/pull/3902#issue-1651369085
 - Intel virtual display: https://github.com/rustdesk/rustdesk/issues/59#issuecomment-1494257375
 - Fake / dummy hdmi https://github.com/rustdesk/rustdesk/issues/59#issuecomment-1494275098 https://github.com/rustdesk/rustdesk/issues/59#issuecomment-1162817430
 - Configure dummy display yourself, https://github.com/rustdesk/rustdesk/issues/3592
+
+# Some help
+- https://github.com/rustdesk/rustdesk/pull/3902#issuecomment-1937900476
