@@ -264,5 +264,10 @@ When you run RustDesk on Windows without installation, you will find the window 
 RustDesk can not run normally on Fedora with default SELinux policy.
 Please configure it correctly, https://rustdesk.com/docs/en/client/linux/selinux/ 
 
+# Access devices on the other self-hosted server.
+https://github.com/rustdesk/rustdesk/issues/6198#issuecomment-1794694273
+![image](https://github.com/rustdesk/rustdesk/assets/71636191/9f61f06d-5b28-4787-b783-b7f1eb5d6430)
+
+
 
 
