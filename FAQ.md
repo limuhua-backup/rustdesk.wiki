@@ -268,6 +268,9 @@ Please configure it correctly, https://rustdesk.com/docs/en/client/linux/selinux
 https://github.com/rustdesk/rustdesk/issues/6198#issuecomment-1794694273
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/9f61f06d-5b28-4787-b783-b7f1eb5d6430)
 
+# Use domain instead of ip for direct ip access.
+https://github.com/rustdesk/rustdesk/discussions/5833
+
 
 
 
