@@ -273,6 +273,10 @@ https://github.com/rustdesk/rustdesk/issues/6198#issuecomment-1794694273
 # Use domain instead of ip for direct ip access.
 https://github.com/rustdesk/rustdesk/discussions/5833
 
+# I have no display
+You need to install virtual display yourself.
+https://github.com/rustdesk/rustdesk/discussions/6444#discussioncomment-8521217
+
 
 
 
