@@ -275,6 +275,7 @@ https://github.com/rustdesk/rustdesk/discussions/5833
 
 # I have no display
 You need to install virtual display yourself.
+
 https://github.com/rustdesk/rustdesk/discussions/6444#discussioncomment-8521217
 
 
