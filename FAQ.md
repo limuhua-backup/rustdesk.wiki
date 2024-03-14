@@ -293,7 +293,7 @@ https://github.com/rustdesk/rustdesk/discussions/6444#discussioncomment-8521217
 
 > The paid version also provides a number of security features not available with the free version, such as extensive logging (login attempts, time/date stamp, originating IP) and client machine management.
 
-# Some X11 connection connection refused issue
+# Some X11 connection refused issue
 https://github.com/rustdesk/rustdesk/discussions/5095#discussioncomment-8768671
 
 > I also hit this in arch kde x11 session.
