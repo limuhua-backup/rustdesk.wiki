@@ -296,7 +296,7 @@ https://github.com/rustdesk/rustdesk/discussions/6444#discussioncomment-8521217
 # Some X11 connection connection refused issue
 https://github.com/rustdesk/rustdesk/discussions/5095#discussioncomment-8768671
 
-> i asm also hit this in arch kde x11 session.
+> I also hit this in arch kde x11 session.
 > ```
 > sudo pacman -S xorg-xhost
 > ```
