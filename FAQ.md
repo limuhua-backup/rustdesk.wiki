@@ -305,5 +305,8 @@ https://github.com/rustdesk/rustdesk/discussions/5095#discussioncomment-8768671
 > xhost +local:root > /dev/null 2>&1
 > ```
 
+# WOL (wake on lan)
+https://www.reddit.com/r/rustdesk/comments/1bkeqcv/wake_on_lan_support/
+
 
 
