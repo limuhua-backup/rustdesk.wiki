@@ -308,5 +308,8 @@ https://github.com/rustdesk/rustdesk/discussions/5095#discussioncomment-8768671
 # WOL (wake on lan)
 https://www.reddit.com/r/rustdesk/comments/1bkeqcv/wake_on_lan_support/
 
+# SOCKS5 proxy failure
+https://github.com/rustdesk/rustdesk/discussions/6398#discussioncomment-9065991
+
 
 
