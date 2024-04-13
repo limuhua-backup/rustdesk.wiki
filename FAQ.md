@@ -318,6 +318,8 @@ https://github.com/rustdesk/rustdesk/discussions/6398#discussioncomment-9065991
 
 - Check your relay server (hbbr/21117) is using the same public key as hbbs. 
 
+  It may be caused by using wrong volumns mapping in docker compose file, please strictly follow https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/installscript/docker/#docker-compose, or some other reasons.
+
 
 
 
