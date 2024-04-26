@@ -248,6 +248,11 @@ or
 
 https://github.com/rustdesk/rustdesk/wiki/Headless-Linux-Support
 
+
+# Run in docker
+
+https://github.com/rustdesk/rustdesk/pull/7811#issuecomment-2072965054
+
 # Can not open issue on Mac/OSX
 https://github.com/rustdesk/rustdesk/discussions/5631#discussioncomment-6943538
 
