@@ -4,6 +4,8 @@ RustDesk 1.2 (nightly build)
 
 **Diabled by default.**
 
+Enable it via command line.
+
 `sudo rustdesk --option allow-linux-headless Y`
 
 or on GUI
