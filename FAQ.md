@@ -347,7 +347,7 @@ Case study:
 
 > A: What happened lately?
 
-> B: Nothing, our rustdesk works since 8 months. But this morning it’s doesn’t work.
+> B: Nothing, our rustdesk works since 8 months. But this morning it’s doesn’t work, even after restarting the docker.
 
 > A: I believe there is some unawared router/network or firewall change on your side causing the problem. You can check access log (controlled device) to see if there is something different. https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs
 
