@@ -386,6 +386,10 @@ end
 Source: https://github.com/flutter/flutter/issues/94914#issuecomment-992898782
 - `flutter run` 👍 
 
+# No Mouse Pointer when no physical mouse detected
+
+https://github.com/rustdesk/rustdesk/issues/672#issuecomment-1146668238
+
 
 
 
