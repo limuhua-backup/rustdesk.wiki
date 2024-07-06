@@ -58,3 +58,6 @@ https://github.com/rustdesk/rustdesk/pull/3902#issue-1651369085
 # Some help
 - https://github.com/rustdesk/rustdesk/pull/3902#issuecomment-1937900476
 - https://github.com/rustdesk/rustdesk/issues/59#issuecomment-2099276097 PI
+
+# A lot of discussion here
+- https://github.com/rustdesk/rustdesk/issues/59
