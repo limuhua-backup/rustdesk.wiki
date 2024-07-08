@@ -402,6 +402,10 @@ Please go to custom clients of web console, modify `API` below to correct url, e
 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/2f16a17e-7ba4-4c6b-bbef-dbe72e582eb9)
 
+# Impossible to get Android input permission
+
+https://github.com/rustdesk/rustdesk/issues/4023#issuecomment-1566588786
+
 
 
 
