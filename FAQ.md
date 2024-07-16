@@ -392,7 +392,7 @@ Source: https://github.com/flutter/flutter/issues/94914#issuecomment-992898782
 
 https://github.com/rustdesk/rustdesk/issues/672#issuecomment-1146668238
 
-# Failed to log in with custom client build
+# Failed to log in with custom client build or public release with wrong API settings.
 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/aeca9ef3-d38e-4925-9234-c15cff29589b)
 
