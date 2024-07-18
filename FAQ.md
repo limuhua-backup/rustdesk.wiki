@@ -146,6 +146,11 @@ https://github.com/elico/rustdesk-ansible-installer
          <img src="https://img.youtube.com/vi/PDnqFnnbVHg/0.jpg" style="width:100%;">
       </a>
 </div>
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=5WmoLqPkn98">
+         <img src="https://img.youtube.com/vi/5WmoLqPkn98/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 # Connection log on server side.
 
