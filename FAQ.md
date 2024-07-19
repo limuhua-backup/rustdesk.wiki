@@ -107,11 +107,7 @@ https://github.com/elico/rustdesk-ansible-installer
 - How to Set Up a RustDesk Server with Docker: A Step-by-Step Guide, https://h3x0r.tech/setting-up-a-rustdesk-server-with-docker.
 - Go to [Discord](https://discord.gg/nDceKgxnkV), there may be some nice users help you. Or search in the discord `welcome` channel, there are many users who have asked similar questions. Whenever, search is your best friend.
 - If you host the server in your intranet with some type of routers, you may have network problem because of NAT hairping, 
-
->   - https://github.com/rustdesk/rustdesk-server/issues/24#issuecomment-1234029480 
->   - https://github.com/rustdesk/rustdesk/issues/732#issuecomment-1300514997 
->   - https://github.com/rustdesk/rustdesk/issues/732#issuecomment-1319433120
-
+https://github.com/rustdesk/rustdesk/wiki/FAQ/#deploy-rustdesk-server-in-intranet
 - With nginx: https://github.com/rustdesk/rustdesk/issues/835#issuecomment-1162169296
 - arm https://github.com/rustdesk/rustdesk-server/issues/125#issuecomment-1320943098
 - Change id, addressbook/api/login and web console? https://github.com/rustdesk/rustdesk/wiki/FAQ#change-id-addressbookapilogin-and-web-console
