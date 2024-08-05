@@ -430,6 +430,14 @@ Below is an example of forwarding local 24 port to remote 22. Then you can acces
 # DDNS
 https://www.reddit.com/r/rustdesk/comments/1ejw8l3/self_hosted_and_dynamic_ip_question/
 
+# How to separate the tabs (enable the separate window mode)?
+
+https://github.com/rustdesk/rustdesk/discussions/2889#discussioncomment-6514549
+
+![image](https://github.com/user-attachments/assets/e0fea4de-fe6c-4978-93ff-5879fc8412a8)
+![image](https://github.com/user-attachments/assets/047a5c6f-0264-474a-977c-60dffc2aaf84)
+
+
 
 
 
