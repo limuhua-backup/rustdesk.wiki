@@ -411,6 +411,7 @@ Please go to custom clients of web console, modify `API` below to correct url, e
 # Impossible to get Android input permission
 
 https://github.com/rustdesk/rustdesk/issues/4023#issuecomment-1566588786
+https://github.com/rustdesk/rustdesk/discussions/6241#discussioncomment-10262867
 
 # Install/Upgrade from command line on Windows.
 
