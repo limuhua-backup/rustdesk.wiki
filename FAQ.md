@@ -459,6 +459,10 @@ https://github.com/rustdesk/rustdesk/pull/3425#issuecomment-1606196384
 https://github.com/rustdesk/rustdesk/discussions/1330#discussioncomment-6860073
 https://github.com/rustdesk/rustdesk/wiki/FAQ#impossible-to-get-android-input-permission
 
+# Steps to create custom clients
+
+https://github.com/rustdesk/rustdesk/discussions/8981#discussioncomment-10277642
+
 
 
 
