@@ -463,6 +463,11 @@ https://github.com/rustdesk/rustdesk/wiki/FAQ#impossible-to-get-android-input-pe
 
 https://github.com/rustdesk/rustdesk/discussions/8981#discussioncomment-10277642
 
+# Android 13 / 14 Input Controll is Restricted by Android due to "Security reasons"
+
+https://github.com/rustdesk/rustdesk/discussions/6241
+
+
 
 
 
