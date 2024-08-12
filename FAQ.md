@@ -467,6 +467,10 @@ https://github.com/rustdesk/rustdesk/discussions/8981#discussioncomment-10277642
 
 https://github.com/rustdesk/rustdesk/discussions/6241
 
+How to remember this.
+`adb shell appops set com.carriez.flutter_hbb PROJECT_MEDIA allow`
+https://github.com/rustdesk/rustdesk/discussions/6241#discussioncomment-10262867
+
 
 
 
