@@ -481,6 +481,10 @@ https://github.com/rustdesk/rustdesk/discussions/8593
 
 https://github.com/rustdesk/rustdesk/issues/2756#issuecomment-2294775234
 
+# The main interface cannot be displayed when using multiple monitors
+
+https://github.com/rustdesk/rustdesk/issues/6223#issuecomment-1787984126
+
 
 
 
