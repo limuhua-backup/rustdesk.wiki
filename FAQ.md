@@ -505,7 +505,7 @@ You need to log in first on RustDesk client to access address books and permissi
 ![image](https://github.com/user-attachments/assets/189e6c73-eaef-40e0-bba8-fed3db1f758b)
 
 
-- Here is how TeamViewer define concurrent connections (sessions).
+- Here is how TeamViewer define concurrent connections, it is the number of individual users who can make outgoing connections simultaneously.
 
 https://community.teamviewer.com/English/discussion/10470/the-maximum-number-of-your-concurrent-teamviewer-sessions-has-been-reached
 
