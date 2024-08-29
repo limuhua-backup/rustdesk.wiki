@@ -496,9 +496,14 @@ https://github.com/rustdesk/rustdesk/issues/6223#issuecomment-1787984126
 
 ![image](https://github.com/user-attachments/assets/0289d1a6-a66a-420e-908f-195fb2a98f53)
 
-- The users you used to log into web console and RustDesk client, these users are shown on users page on web console. The access control are designed based on users and user groups.
+- The users are used to log into web console and RustDesk client, these users are shown on users page on web console. The access control are designed based on users and user groups.
 
 ![image](https://github.com/user-attachments/assets/b0f95215-b6ed-4af2-bc2e-c8dce53b4b28)
+
+You need to log in first on RustDesk client to access address book and permission enabled devices.
+
+![image](https://github.com/user-attachments/assets/189e6c73-eaef-40e0-bba8-fed3db1f758b)
+
 
 - Here is how TeamViewer define concurrent connections (sessions).
 
