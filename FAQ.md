@@ -490,7 +490,7 @@ https://github.com/rustdesk/rustdesk/issues/2756#issuecomment-2294775234
 
 https://github.com/rustdesk/rustdesk/issues/6223#issuecomment-1787984126
 
-# What are managed devices / licensed users / concurrent connections in Pro?
+# What are managed devices / licensed users / concurrent connections in `Pro`?
 
 - The controlled devices which you want to remote to are managed devices, these devices are shown on devices page on web console, excessive devices will be disabled, you can not remote to any more.
 
