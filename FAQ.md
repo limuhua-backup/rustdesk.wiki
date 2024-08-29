@@ -455,6 +455,7 @@ python3 users.py enable --url http://rustdesk.yourcompany.com --token <token> --
 
 # Android "Start on boot" and limitations
 
+https://github.com/rustdesk/rustdesk/issues/3533#issuecomment-1490065448
 https://github.com/rustdesk/rustdesk/pull/3425#issuecomment-1606196384
 https://github.com/rustdesk/rustdesk/discussions/1330#discussioncomment-6860073
 https://github.com/rustdesk/rustdesk/wiki/FAQ#impossible-to-get-android-input-permission
