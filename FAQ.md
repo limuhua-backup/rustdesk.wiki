@@ -492,20 +492,19 @@ https://github.com/rustdesk/rustdesk/issues/6223#issuecomment-1787984126
 
 # What are managed devices / licensed users / concurrent connections in `Pro`?
 
-- The controlled devices which you want to remote to are managed devices, these devices are shown on devices page on web console, excessive devices will be disabled, you can not remote to any more.
+- The controlled devices you wish to access remotely are managed devices. These devices are displayed on the devices page of the `web console`. Excessive devices will be disabled, and you will not be able to access any additional devices remotely.
 
 ![image](https://github.com/user-attachments/assets/0289d1a6-a66a-420e-908f-195fb2a98f53)
 
-- The users are used to log into web console and RustDesk client, these users are shown on users page on web console. The access control are designed based on users and user groups.
+- Users log into the web console and the RustDesk client. These users are displayed on the users page of the `web console`. [`Access control`](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/permissions/) is designed based on individual users and user groups.
 
 ![image](https://github.com/user-attachments/assets/b0f95215-b6ed-4af2-bc2e-c8dce53b4b28)
 
-You need to log in first on RustDesk client to access address books and permission enabled devices.
+You need to log in to the RustDesk client first to access address books and permission-enabled devices.
 
 ![image](https://github.com/user-attachments/assets/189e6c73-eaef-40e0-bba8-fed3db1f758b)
 
-
-- Here is how TeamViewer defines concurrent connections, it is the number of individual users who can make outgoing connections simultaneously.
+- Here is how TeamViewer defines concurrent connections: it is the number of individual users who can make outgoing connections simultaneously.
 
 https://community.teamviewer.com/English/discussion/10470/the-maximum-number-of-your-concurrent-teamviewer-sessions-has-been-reached
 
