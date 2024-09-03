@@ -516,6 +516,10 @@ e.g. `proxy=http://username:password@example.com:8080 ./hbbs`
 
 you can also add `proxy=http://username:password@example.com:8080` to .env file under working directory (where you can see `id_ed25519 / db.sqlite3` files)
 
+# Failed to start cm
+
+https://github.com/rustdesk/rustdesk-server-pro/discussions/382#discussioncomment-10525725
+
 
 
 
