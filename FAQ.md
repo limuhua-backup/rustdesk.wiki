@@ -531,7 +531,9 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/382#discussioncommen
 Edit: 
 
 > `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Layers`:
+>
 > Value name: C:\Program Files\RustDesk\rustdesk.exe
+>
 > Value data: RunAsInvoker
 
 
