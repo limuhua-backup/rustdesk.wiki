@@ -540,8 +540,9 @@ Edit:
 
 https://github.com/rustdesk/rustdesk/discussions/6008#discussioncomment-7268951
 
+# 3rd self-hosting server
 
-
+https://alpenhost.at/rustdesk-server/
 
 
 
