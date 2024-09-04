@@ -536,6 +536,10 @@ Edit:
 >
 > Value data: RunAsInvoker
 
+# Hide cm popup
+
+https://github.com/rustdesk/rustdesk/discussions/6008#discussioncomment-7268951
+
 
 
 
