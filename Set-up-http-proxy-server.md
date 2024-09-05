@@ -20,7 +20,7 @@ To make tinyproxy start after reboot, please do this.
 sudo systemctl enable tinyproxy
 ```
 
-# Configure tinyproxy
+# Configure `tinyproxy`
 
 Please open the the config file `/etc/tinyproxy/tinyproxy.conf` with your prefered editor. Add below lines.
 
