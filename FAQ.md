@@ -518,6 +518,8 @@ e.g. `proxy=http://username:password@example.com:8080 ./hbbs`
 
 you can also add `proxy=http://username:password@example.com:8080` to .env file under working directory (where you can see `id_ed25519 / db.sqlite3` files)
 
+About how to set up http proxy server, please check https://github.com/rustdesk/rustdesk/wiki/Set-up-http-proxy-server
+
 # The connection is interrupted every 10-15 seconds
 
 Check `C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\log\server\RustDesk_rCURRENT.log`, if there is something as below.
