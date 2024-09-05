@@ -169,8 +169,10 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 - Mac: `~/Library/Logs/RustDesk/server/`
 - Linux: `/root/.local/share/logs/RustDesk/server/` or `~/.local/share/logs/RustDesk/server/`
 - Windows: 
-  - Portable: `%AppData%\RustDesk\log\server\`
-  - Installed: `C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\log\server\`
+  - Portable: `%AppData%\RustDesk\log\RustDesk_rCURRENT.log`
+  - Installed: 
+    - Controlled side: `C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\log\server\`
+    - Control side: `%AppData%\RustDesk\log\RustDesk_rCURRENT.log`
 - Android (Available in V1.2.4)
 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/ce224ff8-16cf-4d7e-9277-c106c08a927a)
