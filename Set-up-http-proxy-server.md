@@ -32,11 +32,11 @@ Allow 0.0.0.0/0
 
 Please modify `myuser` / `mypassword` to your values.
 
-By default `tinyproxy` listen to `127.0.0.1`, we modify it to `0.0.0.0` so that it can be accessed from outside.
+By default `tinyproxy` listens to `127.0.0.1`, we modify it to `0.0.0.0` so that it can be accessed from outside.
 
 By default tinyproxy only accepts requests from `127.0.0.0`, we modify it to `0.0.0.0/0` so that it accepts all requests from outside.
 
-By default `tinyproxy` listen to `8888` port, you can find `port 8888` in the config file, and modify it to your value.
+By default `tinyproxy` listens to `8888` port, you can find `port 8888` in the config file, and modify it to your value.
 
 Please restart the server after your modification to config
 
