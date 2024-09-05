@@ -52,7 +52,7 @@ sudo service tinyproxy restart
 curl -x http://<proxy-server-ip>:8888 --proxy-user myuser:mypassword  -L http://www.yahoo.com
 ```
 
-e.g. If you do not add `Allow 0.0.0.0/0` in above config file, you will get something as below. Here you can ask `chatgpt` if you see some errors.
+e.g. If you do not add `Allow 0.0.0.0/0` in above config file, you will get something as below.
 
 ```
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -79,6 +79,11 @@ e.g. If you do not add `Allow 0.0.0.0/0` in above config file, you will get some
 
 </html>
 ```
+
+Here you can ask `chatgpt` if you see some error.
+
+![image](https://github.com/user-attachments/assets/07ecce83-3689-4155-979f-251d242dfd14)
+
 
 # Configure it on RustDesk
 
