@@ -88,7 +88,7 @@ https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#p
 
 # Https server
 
-You can hide `tinyproxy` behind `nginx`.
+You can hide `tinyproxy` behind `nginx`. But I have never tested.
 
 
 
