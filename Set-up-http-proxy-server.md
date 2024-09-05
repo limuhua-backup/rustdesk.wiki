@@ -86,6 +86,9 @@ e.g. If you do not add `Allow 0.0.0.0/0` in above config file, you will somethin
 
 https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#proxy-url
 
+# Https server
+
+You can hide `tinyproxy` behind `nginx`.
 
 
 
