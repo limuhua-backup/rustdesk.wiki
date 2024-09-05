@@ -50,7 +50,7 @@ sudo service tinyproxy restart
 curl -x http://<proxy-server-ip>:8888 --proxy-user myuser:mypassword  -L http://www.yahoo.com
 ```
 
-e.g. If you do not add `Allow 0.0.0.0/0` in above config file, you will something as below.
+e.g. If you do not add `Allow 0.0.0.0/0` in above config file, you will get something as below.
 
 ```
 <?xml version="1.0" encoding="UTF-8" ?>
