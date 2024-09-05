@@ -1,4 +1,6 @@
-This is a tutorial to set up http proxy server on Ubuntu / Debian
+This is a tutorial to set up `http` proxy server on `Ubuntu` / `Debian`.
+
+This `http` proxy server is not `nginx` reverse proxy, there are different things. I know the stupid `chatgpt` will point you to `nginx` when you ask `http proxy server`.
 
 # Install http server
 
