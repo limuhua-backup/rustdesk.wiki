@@ -22,7 +22,7 @@ sudo systemctl enable tinyproxy
 
 # Configure `tinyproxy`
 
-Please open the the config file `/etc/tinyproxy/tinyproxy.conf` with your prefered editor. Add below lines.
+Please open the the config file `/etc/tinyproxy/tinyproxy.conf` and add below lines.
 
 ```
 BasicAuth myuser mypassword
