@@ -1,6 +1,6 @@
 This is a tutorial to set up http proxy server on Ubuntu / Debian
 
-# Install http server first
+# Install http server
 
 Here, we use `tinyproxy`.
 
