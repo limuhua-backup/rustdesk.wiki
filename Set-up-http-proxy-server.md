@@ -10,7 +10,7 @@ Here, we use `tinyproxy`.
 sudo apt install tinyproxy
 ```
 
-The service will be started after installation. Please confirm as below
+The service will start automatically after installation. Please confirm as below.
 
 ```
 sudo service tinyproxy status
