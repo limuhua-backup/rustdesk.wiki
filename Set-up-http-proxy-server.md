@@ -1,6 +1,6 @@
 Set up `http` proxy server on `Ubuntu` / `Debian`.
 
-This `http` proxy is not reverse proxy in `nginx`, there are different things. I know the stupid `chatgpt` will point you to `nginx` when you ask `http proxy server`.
+This HTTP proxy is not the same as a reverse proxy in NGINX; they are different concepts. I know that ChatGPT may direct you to NGINX when you ask about an HTTP proxy server.
 
 # Install http server
 
