@@ -552,5 +552,10 @@ https://alpenhost.at/rustdesk-server/
 
 https://github.com/rustdesk/rustdesk/wiki/Set-up-http-proxy-server
 
+# Mouse is blue circle sometimes
+
+https://github.com/rustdesk/rustdesk/discussions/4945
+https://github.com/rustdesk/rustdesk/issues/9274
+
 
 
