@@ -560,6 +560,6 @@ https://github.com/rustdesk/rustdesk/issues/9274
 
 # Feature request policy
 
-Yes, we prioritize feature requests from our current `Pro` users, but not from potential users. We cannot guarantee a 100% commitment, but if the request makes sense for us and is a common request from several users, we will certainly do it.
+Yes, we prioritize feature requests from our current `Pro` users, but not from potential users. We cannot guarantee a 100% commitment, but if the request makes sense for us or is a common request from several users, we will certainly do it.
 
 
