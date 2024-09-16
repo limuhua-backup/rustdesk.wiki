@@ -1,4 +1,4 @@
-> Be noted, OSS RustDesk Server does not support http proxy, you have to use Pro or public server.
+> Be noted, OSS RustDesk Server does not support http proxy, you have to use `Pro` or public server.
 
 Set up `http` proxy server on `Ubuntu` / `Debian`.
 
