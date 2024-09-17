@@ -249,7 +249,7 @@ or
 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/e5df3d73-6656-43ad-ba7e-557e7a4873ed)
 
-You can force to use relay for all connections in web console of Pro.
+## You can force to use relay for all connections in web console of Pro.
 
 ![image](https://github.com/user-attachments/assets/7f3c737e-aeca-4b7e-94da-dba2e2698b75)
 
