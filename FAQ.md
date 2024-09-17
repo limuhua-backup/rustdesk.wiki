@@ -570,5 +570,10 @@ Yes, we prioritize feature requests from our current `Pro` users, but not from p
 
 ![image](https://github.com/user-attachments/assets/a12eac00-66a9-4b42-bb29-ad9f05117eb4)
 
+# How to change codec?
+
+![image](https://github.com/user-attachments/assets/d76b89ee-9f67-4870-ac3d-cb0398d68d3c)
+
+
 
 
