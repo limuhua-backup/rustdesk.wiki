@@ -566,4 +566,9 @@ https://github.com/rustdesk/rustdesk/issues/9274
 
 Yes, we prioritize feature requests from our current `Pro` users, but not from potential users. We cannot guarantee a 100% commitment, but we will try our best especially for some common requests.
 
+# Where is `Settings`?
+
+![image](https://github.com/user-attachments/assets/a12eac00-66a9-4b42-bb29-ad9f05117eb4)
+
+
 
