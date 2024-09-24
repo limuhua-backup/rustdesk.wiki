@@ -58,7 +58,10 @@ https://github.com/rustdesk/rustdesk/pull/3902#issue-1651369085
 
 # Some help
 - https://github.com/rustdesk/rustdesk/pull/3902#issuecomment-1937900476
-- https://github.com/rustdesk/rustdesk/issues/59#issuecomment-2099276097 PI
+
+# Raspberry PI
+- https://github.com/rustdesk/rustdesk/issues/59#issuecomment-2099276097
+- https://www.reddit.com/r/rustdesk/comments/1fodeku/headless_linux_on_rustdesk_display_and_desktop/
 
 # A lot of discussion here
 - https://github.com/rustdesk/rustdesk/issues/59
