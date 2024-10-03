@@ -578,6 +578,10 @@ Yes, we prioritize feature requests from our current `Pro` users, but not from p
 
 https://github.com/rustdesk/rustdesk-server-pro/discussions/389
 
+# Delete devices with API
+
+https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-9082528
+
 
 
 
