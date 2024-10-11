@@ -498,11 +498,11 @@ https://github.com/rustdesk/rustdesk/issues/6223#issuecomment-1787984126
 
 # What are managed devices / licensed users / concurrent connections in `Pro`?
 
-- The controlled devices you wish to access remotely are managed devices. These devices are displayed on the devices page of the `web console`. Excessive devices will be disabled, and you will not be able to access any additional devices remotely.
+- The controlled devices you wish to access remotely are managed devices. These devices are displayed on the `Devices` page of the `web console`. Excessive devices will be disabled, you can not access these excessive devices remotely.
 
 ![image](https://github.com/user-attachments/assets/0289d1a6-a66a-420e-908f-195fb2a98f53)
 
-- Users log into the web console and the RustDesk client. These users are displayed on the users page of the `web console`. [`Access control`](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/permissions/) is designed based on individual users and user groups.
+- Licensed users, also known as login users, the number of people from your team can log into the web console and the RustDesk client. These users are displayed on the `Users` page of the `web console`. [`Access control`](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/permissions/) is designed on individual users and user groups.
 
 ![image](https://github.com/user-attachments/assets/b0f95215-b6ed-4af2-bc2e-c8dce53b4b28)
 
