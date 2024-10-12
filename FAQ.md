@@ -550,12 +550,6 @@ https://github.com/rustdesk/rustdesk/discussions/6008#discussioncomment-7268951
 
  https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#hide-tray
 
-
-
-# 3rd self-hosting server
-
-https://alpenhost.at/rustdesk-server/
-
 # Set up http proxy
 
 https://github.com/rustdesk/rustdesk/wiki/Set-up-http-proxy-server
