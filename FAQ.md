@@ -596,6 +596,9 @@ Please ensure the time on the server is not out of sync, set the correct time ac
 
 https://github.com/rustdesk/rustdesk-server-pro/discussions/414
 
+# The connection is not allowed, the remote device is disabled
+
+https://github.com/rustdesk/rustdesk-server-pro/discussions/182
 
 
 
