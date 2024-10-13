@@ -592,7 +592,7 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/414
 
 # The connection is not allowed, the remote device is disabled
 
-https://github.com/rustdesk/rustdesk-server-pro/discussions/182
+You need to upgrade your plan for more devices, or https://github.com/rustdesk/rustdesk-server-pro/discussions/182
 
 
 
