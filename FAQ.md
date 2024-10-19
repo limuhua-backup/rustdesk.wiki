@@ -594,6 +594,9 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/414
 
 You need to [upgrade your plan](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#renewupgrade-license) for more devices, or https://github.com/rustdesk/rustdesk-server-pro/discussions/182
 
+# URI / UNI link
+https://github.com/rustdesk/rustdesk/issues/616#issuecomment-1837468064
+
 
 
 
