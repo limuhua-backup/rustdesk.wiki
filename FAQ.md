@@ -557,9 +557,15 @@ https://github.com/rustdesk/rustdesk/discussions/6008#discussioncomment-7268951
 
 # How can we set up a client with a fixed password for unattended remote access?
 
-You preset password with custom client. We do not support password-less access yet, but you can share passwords easily with shared address books.
+You can preset password with custom client. We do not support password-less access yet, but you can share passwords easily with shared address books.
 
 ![image](https://github.com/user-attachments/assets/f8234ce1-f09c-4b49-b98f-0d08165bb319)
+
+# Does the product have an agent that can only receive connection similar to TeamViewer host?
+
+Yes, we provide quick support clients which receive connection only.
+
+https://github.com/rustdesk/rustdesk/discussions/8981
 
 
 # Set up http proxy
