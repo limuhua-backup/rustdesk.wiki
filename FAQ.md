@@ -557,7 +557,7 @@ https://github.com/rustdesk/rustdesk/discussions/6008#discussioncomment-7268951
 
 # How can we set up a client with a fixed password for unattended remote access?
 
-You preset password with custom client.
+You preset password with custom client. We do not support password-less access yet, but you can share passwords easily with shared address books.
 
 ![image](https://github.com/user-attachments/assets/f8234ce1-f09c-4b49-b98f-0d08165bb319)
 
