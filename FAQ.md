@@ -559,7 +559,7 @@ https://github.com/rustdesk/rustdesk/discussions/6008#discussioncomment-7268951
 
 - Method 1
 
-![image](https://github.com/user-attachments/assets/24b46695-937d-43cf-abc2-79ac21eb835f)
+![image](https://github.com/user-attachments/assets/3ab16446-6d94-4fbb-851b-d2292ef4cf20)
 
 - Method 2
 
