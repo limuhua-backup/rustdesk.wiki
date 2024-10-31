@@ -9,7 +9,7 @@ The community releases are free of charge if you wish to self host, no license i
 # Where can I download RustDesk Server?
 You can download RustDesk server from: 
 - https://github.com/rustdesk/rustdesk-server
-- - [Docker Hub](https://hub.docker.com/r/rustdesk/rustdesk-server)
+- [Docker Hub](https://hub.docker.com/r/rustdesk/rustdesk-server)
 
 # The server is asking me for a license, where can I get one from? 
 Please ensure you have downloaded the newest release of RustDesk server as licenses are no longer required for the community release.
