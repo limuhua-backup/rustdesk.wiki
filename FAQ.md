@@ -557,7 +557,7 @@ https://github.com/rustdesk/rustdesk/discussions/6008#discussioncomment-7268951
 
 # How can we set up a client with a fixed password for unattended remote access?
 
-You can preset password with custom client. We do not support password-less access yet, but you can share passwords easily with shared address books. If you want to disable random (one-time) password and hide popup, please follow [this](https://github.com/rustdesk/rustdesk/wiki/FAQ/_edit). You can also set [advanced option](https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#verification-method) to disable random password.
+You can preset password with custom client. We do not support password-less access yet, but you can share passwords easily with shared address books. If you want to disable random (one-time) password and hide popup, please follow [this](https://github.com/rustdesk/rustdesk/wiki/FAQ#hide-connection-popup). You can also set [advanced option](https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#verification-method) to disable random password.
 
 ![image](https://github.com/user-attachments/assets/f8234ce1-f09c-4b49-b98f-0d08165bb319)
 
