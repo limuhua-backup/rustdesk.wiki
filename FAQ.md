@@ -628,7 +628,7 @@ https://github.com/rustdesk/rustdesk/issues/616#issuecomment-1837468064
 
 https://github.com/rustdesk/rustdesk/issues/6223#issuecomment-1945512879
 
-# How to use RDP via tcp tunning (port forward) ?
+# How to use RDP via tcp tunneling (port forward) ?
 
 If both sides are Windows, you can see a `RDP` shortcut as below. 
 
@@ -636,7 +636,7 @@ If both sides are Windows, you can see a `RDP` shortcut as below.
 
 Otherwise, please follow below: 
 
-- Start `tcp tunning` first.
+- Start `tcp tunneling` first.
 
 ![image](https://github.com/user-attachments/assets/2fefcd36-9ef0-43fc-b8b6-4656f0685464)
 
