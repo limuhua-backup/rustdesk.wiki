@@ -504,7 +504,7 @@ The controlled devices you wish to access remotely are managed devices. These de
 ![image](https://github.com/user-attachments/assets/0289d1a6-a66a-420e-908f-195fb2a98f53)
 
 ## Licensed users
-Licensed users, also known as login users, the number of people from your team can log into the web console and the RustDesk client. These users are displayed on the `Users` page of the `web console`. [`Access control`](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/permissions/) is designed on individual users and user groups.
+Licensed users, also known as login users, the number of people from your team can log into the web console and the RustDesk client. These users are displayed on the `Users` page of the `web console`. [`Access control`](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/permissions/) and shared address books are designed on individual users and user groups.
 
 ![image](https://github.com/user-attachments/assets/b0f95215-b6ed-4af2-bc2e-c8dce53b4b28)
 
