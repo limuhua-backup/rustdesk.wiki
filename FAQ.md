@@ -347,7 +347,7 @@ We encountered this issue when there are multiple RustDesk clients operating on 
 https://rustdesk.com/docs/en/client/linux/#login-screen
 Above may not work in some distro or gnome version, here is fix (may be not proper) https://github.com/rustdesk/rustdesk/issues/8106#issuecomment-2122537264
 
-# Prevent andoid service from being killed by system
+# Prevent Android service from being killed by the system
 https://github.com/rustdesk/rustdesk/issues/6192#issuecomment-1848358333
 
 # Failed to connect via rendezvous server: Please try later
