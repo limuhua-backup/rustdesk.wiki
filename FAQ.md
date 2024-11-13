@@ -246,7 +246,7 @@ Try out [force relay](https://github.com/rustdesk/rustdesk/wiki/FAQ#force-relay)
 - https://github.com/rustdesk/rustdesk-server-pro/discussions/386#discussioncomment-10631971
 - The controlled side is configured with wrong key 
 
-Please check [access logs](https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs) on the controlled side, along with the hbbs and hbbr logs; you can find more clues.
+Please check [access logs](https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs) on the controlled side, along with the `hbbs` and `hbbr` logs; you can find more clues.
 
 # Force relay
 
