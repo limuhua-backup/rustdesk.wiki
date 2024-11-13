@@ -240,12 +240,13 @@ This mode is for compatibility with RustDesk <= 1.1.9.
 
 # `deadline has elapsed`
 
-Possible reasons
+Try out [force relay](https://github.com/rustdesk/rustdesk/wiki/FAQ#force-relay) first. If it does not work, please check the possible reasons below:
+
 - You do not install [`hbbr`](https://github.com/rustdesk/rustdesk-server-pro/discussions/372#discussioncomment-10475836) yet
 - https://github.com/rustdesk/rustdesk-server-pro/discussions/386#discussioncomment-10631971
 - The controlled side is configured with wrong key 
 
-Please check [access log](https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs) on controlled side, together with `hbbs` and `hbbr` log, you can find more clues.
+Please check [access logs](https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs) on the controlled side, along with the hbbs and hbbr logs; you can find more clues.
 
 # Force relay
 
