@@ -242,7 +242,7 @@ This mode is for compatibility with RustDesk <= 1.1.9.
 
 Possible reasons
 - You do not install [`hbbr`](https://github.com/rustdesk/rustdesk-server-pro/discussions/372#discussioncomment-10475836) yet
-- https://github.com/rustdesk/rustdesk-server-pro/discussions/386#discussioncomment-10631971, you do not set relay server explictly when your RustDesk client and `hbbs` are in the same intranet
+- https://github.com/rustdesk/rustdesk-server-pro/discussions/386#discussioncomment-10631971
 - The controlled side is configured with wrong key 
 
 # Force relay
