@@ -661,7 +661,7 @@ Otherwise, please follow below:
 
 - Now, you can connect to RDP via `localhost:1234`.
 
-# What is the callback / clietn id / secret of Azure in Pro?
+# What is the callback / client id / secret of Azure in Pro?
 
 The callback is the public URL of the API so `https://[yourservername]/api/oidc/callback` as long as you setup https and a public URL.  The Client ID and secret are part of the Azure application setup steps in [the instructions](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/oidc/azure/)
 
