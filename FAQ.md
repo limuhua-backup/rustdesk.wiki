@@ -668,6 +668,10 @@ The callback is the public URL of the API so `https://[yourservername]/api/oidc/
 # What about casual support cases for Pro? 
 We provide this [solution](https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-10083053) if you have some devices that need to be supported occasionally without unattended access.
 
+# Security Information
+
+https://github.com/rustdesk/rustdesk/discussions/9835
+
 
 
 
