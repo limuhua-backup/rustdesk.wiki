@@ -472,6 +472,7 @@ python3 users.py view --url http://rustdesk.yourcompany.com --token <token> --na
 python3 users.py disable --url http://rustdesk.yourcompany.com --token <token> --name test
 python3 users.py enable --url http://rustdesk.yourcompany.com --token <token> --name test
 ```
+- Audit logs: please use `/api/audits/conn`, `/api/audits/file`, `/api/audits/alarm`, `/api/audits/console`, on support 'Get' for logs.
 
 
 # Android "Start on boot" and limitations
