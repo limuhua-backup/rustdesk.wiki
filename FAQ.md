@@ -472,7 +472,7 @@ python3 users.py view --url http://rustdesk.yourcompany.com --token <token> --na
 python3 users.py disable --url http://rustdesk.yourcompany.com --token <token> --name test
 python3 users.py enable --url http://rustdesk.yourcompany.com --token <token> --name test
 ```
-- Audit logs: please use `/api/audits/conn`, `/api/audits/file`, `/api/audits/alarm`, `/api/audits/console`, only support 'Get' for logs.
+- Audit logs: please use `/api/audits/conn`, `/api/audits/file`, `/api/audits/alarm`, `/api/audits/console`, only support 'Get' for logs. Avaiable filters are `remote`, `local`, `created_at`, `remote_device_name`, `local_device_name`, same to what you see on the web console.
 
 
 # Android "Start on boot" and limitations
