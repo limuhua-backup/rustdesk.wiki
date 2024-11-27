@@ -676,6 +676,10 @@ We provide this [solution](https://github.com/rustdesk/rustdesk-server-pro/discu
 
 https://github.com/rustdesk/rustdesk/discussions/9835
 
+# Failed to connect to wss relay server with public web client
+
+https://discord.com/channels/804630702657110016/1159882924494159872/1311145605149622344
+
 
 
 
