@@ -649,7 +649,9 @@ https://github.com/rustdesk/rustdesk/issues/6223#issuecomment-1945512879
 
 # How to use RDP via tcp tunneling (port forward) ?
 
-If both sides are Windows, you can see a `RDP` shortcut as below. Please make sure the RDP service is turned on on your controlled side. Windows RDP service is not ready on Windows Home edition, you need Windows Pro edition.
+Please make sure the RDP service is turned on on your controlled side. The Windows RDP service is not available on Windows Home edition; you need Windows Pro edition.
+
+If both sides are Windows, you can see a `RDP` shortcut as below.
 
 ![image](https://github.com/user-attachments/assets/be53c4b4-e8c2-4a88-a169-67dcbc03f51b)
 
