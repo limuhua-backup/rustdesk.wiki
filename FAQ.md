@@ -605,7 +605,7 @@ https://github.com/rustdesk/rustdesk/issues/9274
 
 # Feature request policy
 
-Yes, we prioritize feature requests from our current `Pro` users, but not from potential users. We cannot guarantee a 100% commitment, but we will try our best especially for some common requests.
+Yes, we prioritize feature requests from our current `Pro` users, but not from potential users. We cannot guarantee a 100% commitment, but we will try our best especially for some common requests. Please submit your feature request on https://github.com/rustdesk/rustdesk-server-pro
 
 # Where is `Settings`?
 
