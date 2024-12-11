@@ -167,7 +167,11 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 
 > Our free public server does not persist access log yet.
 
-- Mac: `~/Library/Logs/RustDesk/server/`
+- Mac: 
+  - Not install: `~/Library/Logs/RustDesk/RustDesk_rCURRENT.log`
+  - Installed:
+    - Controlled side: `~/Library/Logs/RustDesk/server/RustDesk_rCURRENT.log`
+    - Control side: `~/Library/Logs/RustDesk/RustDesk_rCURRENT.log`
 - Linux: `/root/.local/share/logs/RustDesk/server/` or `~/.local/share/logs/RustDesk/server/`
 - Windows: 
   - Portable: `%AppData%\RustDesk\log\RustDesk_rCURRENT.log`
