@@ -691,7 +691,7 @@ https://discord.com/channels/804630702657110016/1159882924494159872/131114560514
 ![image](https://github.com/user-attachments/assets/3110c6d6-8dab-40ff-886e-b5c40b68e3aa)
 
 Google etc can be accessed.
-Final reason.
+The final reason is related to the user's cloud provider.
 > It was a problem with our cloud provider.
 
 
