@@ -686,7 +686,7 @@ https://github.com/rustdesk/rustdesk/discussions/9835
 
 https://discord.com/channels/804630702657110016/1159882924494159872/1311145605149622344
 
-# Unable to Validate License
+# Unable to Validate License (Failed to update license)
 
 ![image](https://github.com/user-attachments/assets/3110c6d6-8dab-40ff-886e-b5c40b68e3aa)
 
