@@ -701,5 +701,8 @@ The final reason is related to the user's cloud provider.
 # Windows 10 opens the software with a white screen and no content (monitor/display turned off)
 https://github.com/rustdesk/rustdesk/discussions/10344
 
+# Windows connect to specific Session
+https://github.com/rustdesk/rustdesk/discussions/2095
+
 
 
