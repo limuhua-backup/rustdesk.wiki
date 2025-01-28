@@ -704,5 +704,10 @@ https://github.com/rustdesk/rustdesk/discussions/10344
 # Windows connect to specific Session
 https://github.com/rustdesk/rustdesk/discussions/2095
 
+# Connection note
+![image](https://github.com/user-attachments/assets/a1df58ed-3c14-48cd-8be5-b3f7f822e553)
+![image](https://github.com/user-attachments/assets/3fab0532-ac0d-4a9c-a7b9-6c11e38b57b4)
+
+
 
 
