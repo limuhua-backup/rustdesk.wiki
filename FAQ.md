@@ -708,6 +708,11 @@ https://github.com/rustdesk/rustdesk/discussions/2095
 ![image](https://github.com/user-attachments/assets/a1df58ed-3c14-48cd-8be5-b3f7f822e553)
 ![image](https://github.com/user-attachments/assets/3fab0532-ac0d-4a9c-a7b9-6c11e38b57b4)
 
+# Business name and VAT etc in the invoice
+Please turn on the "I'm purchasing as a business" option in the payment page as below first, then you can fill in your business details including VAT etc.
+![image](https://github.com/user-attachments/assets/e8403a2d-9a8a-4849-a06b-0c13dc758277)
+
+
 
 
 
