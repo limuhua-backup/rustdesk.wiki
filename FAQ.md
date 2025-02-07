@@ -715,7 +715,9 @@ Please turn on the "I'm purchasing as a business" option in the payment page as 
 # Migrate self-hosting OSS version to Pro
 
 It depends how you installed the OSS version.
+
 I would suggest https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/#migrate-to-new-host-and-backup--restore
+
 If you install the OSS version with script, you could try out https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/installscript/#convert-from-open-source, but many guys failed with the upgrade script, so we still suggest the first link.
 
 
