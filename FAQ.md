@@ -720,5 +720,7 @@ I would suggest https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/#migr
 
 If you install the OSS version with script, you could try out https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/installscript/#convert-from-open-source, but many guys failed with the upgrade script, so we still suggest the first link.
 
-
+# Renew / upgrade license
+Please follow [this link](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#renewupgrade-license) to renew or upgrade (if you want more users and devices) your license.
+It won't generate new license key, it will renew / upgrade your current license, after payment, pleaes [follow this](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#renewupgrade-license:~:text=you%20need%20to-,proceed,-to%20the%20web) to make the change take effect.
 
