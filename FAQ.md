@@ -722,5 +722,10 @@ If you install the OSS version with script, you could try out https://rustdesk.c
 
 # Renew / upgrade license
 Please follow [this link](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#renewupgrade-license) to renew or upgrade (if you want more users and devices) your license.
-It won't generate new license key, it will renew / upgrade your current license, after payment, pleaes [follow this](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#renewupgrade-license:~:text=you%20need%20to-,proceed,-to%20the%20web) to make the change take effect.
+
+It won't generate new license key, it will renew / upgrade your current license.
+
+After payment, you need to proceed to the web console to activate it manually as below. Just click on Edit, then OK, no need to edit anything, because your license key remains the same.
+
+![image](https://github.com/user-attachments/assets/7f2e6ded-881e-4ac8-b446-e7c132f29a63)
 
