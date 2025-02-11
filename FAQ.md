@@ -731,3 +731,7 @@ After payment, you need to proceed to the web console to activate it manually as
 
 ![image](https://github.com/user-attachments/assets/7f2e6ded-881e-4ac8-b446-e7c132f29a63)
 
+# SSL/TLS/HTTPS setup with NGINX
+https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#set-up-https-for-web-console-manually
+
+
