@@ -745,4 +745,4 @@ https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#9-log-in-to-your
 Though custom license has unlimited connections, but it has limited devices, excessive devices will be disabled. Though custom2 has limited connections, but excessive devices won't be disabled, though they can not be assigned to users and no permission control, they can still be accessible, this is ok for casual/one-time/quick support scenario.
 
 # Migrate license to another machine
-The license can not be used on one machine, but you can migrate it to another one if current machine down, https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#invoices-license-retrieval-and-migration
+The license can only be used on one machine, but you can migrate it to another machine if current machine gets down, https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#invoices-license-retrieval-and-migration
