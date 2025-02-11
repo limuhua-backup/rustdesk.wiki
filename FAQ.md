@@ -740,3 +740,6 @@ https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-
 
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#9-log-in-to-your-server-from-rustdesk-public-web-client-at-httpsrustdeskcomweb
 
+# Custom2 license has limited connections, but custom license has unlimited
+
+Though custom license has unlimited connections, but it has limited devices, excessive devices will be disabled. Though custom2 has limited connections, but excessive devices won't not be disabled, though they can not be assigned to users and no permission control, they can still be accessed, this is ok for casual support case.
