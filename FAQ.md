@@ -737,5 +737,6 @@ https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#set-up-https-for
 # WSS setup for web client V2 preview
 
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-secure-wss-support-for-the-id-server-and-relay-server-to-enable-secure-communication-for-the-web-client
+
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#9-log-in-to-your-server-from-rustdesk-public-web-client-at-httpsrustdeskcomweb
 
