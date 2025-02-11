@@ -734,7 +734,7 @@ After payment, you need to proceed to the web console to activate it manually as
 # SSL/TLS/HTTPS setup with NGINX
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#set-up-https-for-web-console-manually
 
-# WSS setup for web client V2 preview
+# WSS and CORS setup for web client V2 preview
 
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-secure-wss-support-for-the-id-server-and-relay-server-to-enable-secure-communication-for-the-web-client
 
