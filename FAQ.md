@@ -749,7 +749,7 @@ The license can only be used on one machine, but you can migrate it to another m
 
 # Unattended access
 
-You can get unattended access after you set permanent password on the controlled side or preset password on custom client.
+You can get unattended access after you set permanent password on the controlled side or preset password on custom client, or set password from command line `rustdesk.com --password <password>`.
 
 ![image](https://github.com/user-attachments/assets/9b1c58b5-f565-49d0-9143-34d09f51708d)
 ![image](https://github.com/user-attachments/assets/d4dbc318-148e-4170-b2d4-d50383f136c3)
