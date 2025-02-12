@@ -746,3 +746,14 @@ Though custom license has unlimited connections, but it has limited devices, exc
 
 # Migrate license to another machine
 The license can only be used on one machine, but you can migrate it to another machine if current machine gets down, https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#invoices-license-retrieval-and-migration
+
+# Unattended access
+
+You can get unattended access after you set permanent password on the controlled side or preset password on custom client.
+
+![image](https://github.com/user-attachments/assets/9b1c58b5-f565-49d0-9143-34d09f51708d)
+![image](https://github.com/user-attachments/assets/d4dbc318-148e-4170-b2d4-d50383f136c3)
+
+
+
+
