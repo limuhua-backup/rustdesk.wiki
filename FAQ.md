@@ -754,6 +754,14 @@ You can get unattended access after you set permanent password on the controlled
 ![image](https://github.com/user-attachments/assets/9b1c58b5-f565-49d0-9143-34d09f51708d)
 ![image](https://github.com/user-attachments/assets/d4dbc318-148e-4170-b2d4-d50383f136c3)
 
+# Concerned about managed devices and quick support
+https://github.com/rustdesk/rustdesk/wiki/FAQ#managed-devices
+
+https://github.com/rustdesk/rustdesk/wiki/FAQ#what-about-casual-support-cases-for-pro
+
+https://github.com/rustdesk/rustdesk/wiki/FAQ#custom2-license-has-limited-connections-but-custom-license-has-unlimited
+
+
 
 
 
