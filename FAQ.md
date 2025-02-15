@@ -770,7 +770,8 @@ https://github.com/rustdesk/rustdesk/wiki/FAQ#what-about-casual-support-cases-fo
 
 https://github.com/rustdesk/rustdesk/wiki/FAQ#custom2-license-has-limited-connections-but-custom-license-has-unlimited
 
-
+# Reset password/email verification / 2fa verification in Pro of web console
+https://github.com/rustdesk/rustdesk-server-pro/discussions/183
 
 
 
