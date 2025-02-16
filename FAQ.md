@@ -776,9 +776,11 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/183
 # Assign address book
 
 - Assign in the custom client
+
 https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#preset-address-book-name--preset-address-book-tag
 
 - Assign in command line
+
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/console/#assign-device-usersgroupsstrategies-to-devices
 
 
