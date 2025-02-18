@@ -624,7 +624,7 @@ Yes, we prioritize feature requests from our current `Pro` users, but not from p
 
 # Feature request policy of OSS
 
-We might change your FR to general or idea tag if we do not agree with your requirement.
+We might change your FR to general or idea category if we do not agree with your requirement. Please do not try to convince us. We know all requests are the most important for you, but sorry, it is for you, we have our concerns. I do not attempt to convince you, so please do not convince us either.
 
 # Where is `Settings`?
 
