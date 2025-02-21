@@ -3,6 +3,7 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 
 # Apple / Google Store
 - Google Store: We removed ourself from Google Store due to scamming, https://github.com/rustdesk/rustdesk/discussions/5660
+> Please do not ask why the other vendors do not do this? Selfish guys have no way to understand this.
 - Apple Store: https://apps.apple.com/us/app/rustdesk-remote-desktop/id1581225015
 
 # How much does the community version of RustDesk server cost? 
