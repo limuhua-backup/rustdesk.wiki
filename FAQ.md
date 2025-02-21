@@ -794,5 +794,6 @@ https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#p
 
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/console/#assign-device-usersgroupsstrategies-to-devices
 
-
+- Bind RootCAs of host to docker container
+https://github.com/rustdesk/rustdesk-server-pro/issues/99#issuecomment-2674522210
 
