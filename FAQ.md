@@ -2,9 +2,8 @@
 https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 
 # Apple / Google Store
-Google Store: We removed ourself from Google Store due to scamming, https://github.com/rustdesk/rustdesk/discussions/5660
-
-Apple Store: https://apps.apple.com/us/app/rustdesk-remote-desktop/id1581225015
+- Google Store: We removed ourself from Google Store due to scamming, https://github.com/rustdesk/rustdesk/discussions/5660
+- Apple Store: https://apps.apple.com/us/app/rustdesk-remote-desktop/id1581225015
 
 # How much does the community version of RustDesk server cost? 
 The community releases are free of charge if you wish to self host, no license is required. 
