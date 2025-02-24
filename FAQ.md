@@ -616,7 +616,7 @@ You can preset password with custom client. We do not support password-less acce
 
 # Does the product have an agent that can only receive connection similar to TeamViewer host?
 
-Yes, we provide quick support clients which receive connection only.
+Yes, we provide quick support clients (you do not have to install it) which receive connection only.
 
 https://github.com/rustdesk/rustdesk/discussions/8981
 
