@@ -614,13 +614,6 @@ You can preset password with custom client. We do not support password-less acce
 
 ![image](https://github.com/user-attachments/assets/f8234ce1-f09c-4b49-b98f-0d08165bb319)
 
-# Does the product have an agent that can only receive connection similar to TeamViewer host?
-
-Yes, we provide quick support clients (you do not have to install it) which receive connection only.
-
-https://github.com/rustdesk/rustdesk/discussions/8981
-
-
 # Set up http proxy
 
 https://github.com/rustdesk/rustdesk/wiki/Set-up-http-proxy-server
@@ -705,6 +698,12 @@ The callback is the public URL of the API so `https://[yourservername]/api/oidc/
 
 # What about casual support cases for Pro? 
 We provide this [solution](https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-10083053) if you have some devices that need to be supported occasionally without unattended access.
+
+# Does the product have an agent that can only receive connection similar to TeamViewer host?
+
+Yes, we provide quick support clients (you do not have to install it) which receive connection only.
+
+https://github.com/rustdesk/rustdesk/discussions/8981
 
 # Security Information
 
