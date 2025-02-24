@@ -172,6 +172,7 @@ One RustDesk user shared his method for creating an HTTPS proxy with Apache2. I 
 >     ufw allow 4443/tcp
 >  
 > Finally configure it on rustdesk:
+
 ![image](https://github.com/user-attachments/assets/b2d0db7e-b42b-4077-9bdc-ce003ac677d2)
 
 
