@@ -5,7 +5,7 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 - Google Store: We removed ourself from Google Store due to scamming, https://github.com/rustdesk/rustdesk/discussions/5660
 > - Why do you do this?
 > 
-> I know it does not make sense, but it is useful, we seldomly receive mails from police since then, though we can not control scammers switch to the other tools.
+> I know it does not make sense, but it is useful, though we can not control scammers switch to the other tools.
 > - Why don’t other vendors do this?
 >
 > Both TeamViewer and AnyDesk have frequently been targeted by scams. You can verify this by searching online or checking their Reddit communities. I cannot answer why they haven’t implemented similar measures—you would need to ask them directly.
