@@ -3,12 +3,12 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 
 # Apple / Google Store
 - Google Store: We removed ourself from Google Store due to scamming, https://github.com/rustdesk/rustdesk/discussions/5660
-> - Why the other vendors do not do this? 
+> - Why don’t other vendors do this?
 >
-> Both TeamViewer and AnyDesk have been scammed frequently, you can google or search in their Reddit. I can not answer "why" for them, you need to ask them.
-> - Will be self-hosting scammed?
+> Both TeamViewer and AnyDesk have frequently been targeted by scams. You can verify this by searching online or checking their Reddit communities. I cannot answer why they haven’t implemented similar measures—you would need to ask them directly.
+> - Can be self-hosting scammed?
 >
-> Of course, actually most of scammers use the self-hosting solution. But please do not mix the conception of being scammed and being hacked. Self-hosting is still secure solution harder to be hacked compared to SaaS.
+> Yes, absolutely. In fact, many scammers use self-hosting solutions. They set up their own servers and trick users (often targeting seniors) into installing custom clients that connect to their self-hosted servers. However, it’s important not to confuse the concept of being scammed (social engineering) with being hacked (technical breaches). Self-hosting, when properly secured, remains a safer and more secure solution compared to SaaS, as it is harder to hack.
 - Apple Store: https://apps.apple.com/us/app/rustdesk-remote-desktop/id1581225015
 
 # How much does the community version of RustDesk server cost? 
