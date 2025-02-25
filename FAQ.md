@@ -544,7 +544,7 @@ https://github.com/rustdesk/rustdesk/issues/6223#issuecomment-1787984126
 # What are managed devices / licensed users / concurrent connections in `Pro`?
 
 ## Managed devices
-The controlled devices you wish to access remotely are managed devices. These devices are displayed on the `Devices` page of the `web console`. **Excessive devices will be disabled** (you can not remote access a disabled device), you can not access these excessive devices remotely. The number of managed devices on the plan is also the maximum number of items allowed in one address book. If you choose [the license](https://rustdesk.com/pricing#custom2) with limited concurrent connections, excessive devices won't be disabled, but these devices can not be assigned to users for access control (ACL).
+The controlled devices you wish to access remotely are managed devices. These devices are displayed on the `Devices` page of the `web console`. **Excessive devices will be disabled** (you can not remote access a disabled device), you can not access these excessive devices remotely. The number of managed devices on the plan is also the maximum number of items allowed in one address book.
 
 ![image](https://github.com/user-attachments/assets/0289d1a6-a66a-420e-908f-195fb2a98f53)
 
