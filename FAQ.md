@@ -752,7 +752,7 @@ Please follow [this link](https://rustdesk.com/docs/en/self-host/rustdesk-server
 
 It won't generate new license key, it will renew / upgrade your current license.
 
-![image](https://github.com/user-attachments/assets/d69ca45e-4a44-4145-b471-e168394f2d11)
+![image](https://github.com/user-attachments/assets/716b16fa-c1f4-4ad6-88c5-62f0df1b257f)
 
 The upgrade will also extend your license expiry to a full year, so you will see the charge higher than your expectation, it is not a bug, and the calculation is correct. Why do we do this? Imagine you only have one day left before your license expires. Upgrading a license with just one day remaining doesn't make much sense. Therefore, for simplicity, we extend it to a full year regardless of how many days are left.
 
