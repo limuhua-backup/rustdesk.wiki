@@ -812,7 +812,8 @@ We do not have password-less easy access mode for the time being yet. But you ca
 Then on the controlling side, you can use [default-connect-password option](https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#default-connect-password) or use preset password in address book.
 
 # RustDesk Service does not start automatically
-> RustDesk team: I noticed from your "rustdesk.exe --silent-install 1" log, you triggered this. Have you ever stopped the service manually before on the rustdesk client?
+> User: When I start either the RustDesk Custom Client or the normal Client, I have to manually start the RustDesk Service every time. `"C:\Program Files\RustDesk-Persch\rustdesk-persch.exe" --install-service`. Is there a better workaround available?
+> RustDesk team: I noticed from your `rustdesk.exe --silent-install 1` log, you triggered this. Have you ever stopped the service manually before on the rustdesk client?
 
 ![image](https://github.com/user-attachments/assets/80f74fa4-4c67-46d4-bc46-ca13e883743e)
 
