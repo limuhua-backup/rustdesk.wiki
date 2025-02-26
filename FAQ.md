@@ -451,7 +451,7 @@ Please go to custom clients of web console, modify `API` below to correct url, e
 Here is a good example, https://github.com/rustdesk/rustdesk/discussions/8999
 
 # Connection Log or device name on devices page of web console is empty
-Actually it is the same problem as [above](https://github.com/rustdesk/rustdesk/wiki/FAQ#failed-to-log-in-with-custom-client-build-or-public-release-with-wrong-api-settings), you have wrong API settings. 
+Actually it is the same problem as above, [set correct `API` (the same as web console address)](https://github.com/rustdesk/rustdesk/wiki/FAQ#failed-to-log-in-with-custom-client-build-or-public-release-with-wrong-api-settings), you have wrong API settings. 
 
 Please confirm the [API address](https://github.com/rustdesk/rustdesk-server-pro/discussions/540#discussioncomment-12203843
 ) again.
