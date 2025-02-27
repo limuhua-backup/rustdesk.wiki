@@ -833,7 +833,7 @@ Then on the controlling side, you can use [default-connect-password option](http
 
 > User: Yes, I stopped the service via the tray icon in Windows. My mistake! The problem is solved. Sorry for taking up your time.
 
-# Docke dns problem
+# Docke ssl / dns problem
 > User: We are using docker compose and after a reboot of Rustdesk the console is displaying “License is not verified yet”. License key hasn’t changed since installation and editing it gives us error below :
 ![image](https://github.com/user-attachments/assets/ecaf5bd7-35a3-44ac-afac-0d584f707ce1)
 
