@@ -735,7 +735,7 @@ The final reason is related to the user's cloud provider.
 
 If you run container (Docker etc), there might be DNS problem with container.
 
-# Docke ssl problem
+# Docker ssl problem
 > User: We are using docker compose and after a reboot of Rustdesk the console is displaying “License is not verified yet”. License key hasn’t changed since installation and editing it gives us error below :
 ![image](https://github.com/user-attachments/assets/ecaf5bd7-35a3-44ac-afac-0d584f707ce1)
 
