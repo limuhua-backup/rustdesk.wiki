@@ -845,5 +845,4 @@ Then on the controlling side, you can use [default-connect-password option](http
 
 # Key mismatch
 
-https://www.reddit.com/search/?q=key+mismatch&cId=441dae65-f054-4936-ab15-b38e6bac6c27&iId=1c2243d1-b51a-40eb-be20-07f8b69ba3d2
-
+https://www.reddit.com/r/rustdesk/search/?q=key+mismatch&cId=9300c8dc-ab3b-47dd-b6da-354611a649d7&iId=7816df66-cb99-47aa-bd6a-46c427c5b3a2
