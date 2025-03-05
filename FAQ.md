@@ -851,3 +851,7 @@ Then on the controlling side, you can use [default-connect-password option](http
 # Key mismatch
 
 https://www.reddit.com/r/rustdesk/search/?q=key+mismatch&cId=9300c8dc-ab3b-47dd-b6da-354611a649d7&iId=7816df66-cb99-47aa-bd6a-46c427c5b3a2
+
+# RustDesk Service service terminated unexpectedly
+
+https://github.com/rustdesk/rustdesk/discussions/11006
