@@ -855,3 +855,9 @@ https://www.reddit.com/r/rustdesk/search/?q=key+mismatch&cId=9300c8dc-ab3b-47dd-
 # RustDesk Service service terminated unexpectedly
 
 https://github.com/rustdesk/rustdesk/discussions/11006
+
+# Can not delete devices on web console
+You can delete a device only when it is offline and disabled. If the device is always online, you cannot delete it because it will reconnect and appear online again after deletion. In such cases, you can only disable it. A disabled device has the same effect as a deleted one—it becomes inaccessible and does not continues to occupy a slot in your license's device limit.
+
+
+
