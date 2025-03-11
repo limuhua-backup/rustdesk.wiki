@@ -864,3 +864,6 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/572
 
 # Unknown custom clients downloads and executions
 https://github.com/rustdesk/rustdesk-server-pro/issues/312
+
+# Showing multiple remote minotors as individual windows
+https://x.com/rustdesk/status/1714199082640581039
