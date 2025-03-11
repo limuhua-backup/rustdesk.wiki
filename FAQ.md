@@ -867,3 +867,10 @@ https://github.com/rustdesk/rustdesk-server-pro/issues/312
 
 # Showing multiple remote minotors as individual windows
 https://x.com/rustdesk/status/1714199082640581039
+
+# Open connection in new window rather than tab
+![image](https://github.com/user-attachments/assets/5aacd546-7eb9-43a4-b3a8-28bc4301135a)
+or turn off below
+![image](https://github.com/user-attachments/assets/243637fa-7008-440b-91af-ed16f21687eb)
+
+
