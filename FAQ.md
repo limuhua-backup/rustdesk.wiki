@@ -82,7 +82,7 @@ First you should set relay server with public ip explicitly on "settings" -> "re
 
 If you host the server in your intranet with some type of routers, you may have network problem because of NAT hairping.
 
-Go to [access logs](https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs) on controlled side, you can see more details about failures.
+Go to [access logs](https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs) on controlled side, you can see more details about failures, also check connection logs (%AppData%\RustDesk\log\RustDesk_rCURRENT.log) on controlling side.
 
 https://rustdesk.com/docs/en/self-host/nat-loopback-issues/
 
