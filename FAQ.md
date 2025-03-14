@@ -80,7 +80,9 @@ The hardware requirements are very low, the minimum configuration of the cloud s
 
 First you should set relay server with public ip explicitly on "settings" -> "relay" of web console.
 
-If you host the server in your intranet with some type of routers, you may have network problem because of NAT hairping,
+If you host the server in your intranet with some type of routers, you may have network problem because of NAT hairping.
+
+Go to [access logs](https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs) on controlled side, you can see more details about failures.
 
 https://rustdesk.com/docs/en/self-host/nat-loopback-issues/
 
