@@ -884,4 +884,7 @@ or turn off below
 
 ![image](https://github.com/user-attachments/assets/243637fa-7008-440b-91af-ed16f21687eb)
 
+# Need to set license everyting after restarting container
+
+[you HAVE to use network_mode: "host" to ensure licensing persists](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/installscript/docker/#:~:text=HAVE%20to%20use-,network_mode,-%3A%20%22host%22%20to)
 
