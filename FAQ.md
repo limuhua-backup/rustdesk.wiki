@@ -789,7 +789,7 @@ It won't generate new license key, it will renew / upgrade your current license.
 
 The upgrade will also extend your license expiry to a full year, so you will see the charge higher than your expectation, it is not a bug, and the calculation is correct. Why do we do this? Imagine you only have one day left before your license expires. Upgrading a license with just one day remaining doesn't make much sense. Therefore, for simplicity, we extend it to a full year regardless of how many days are left.
 
-After making the payment, please refresh the license as below to activate it.
+After making the payment, please refresh the license [as below](https://github.com/rustdesk/rustdesk/wiki/FAQ#refresh-license) to activate it.
 
 # Refresh license
 After payment, you need to proceed to the web console to activate it manually as below. Just click on Edit, then OK, no need to edit anything, because your license key remains the same.
