@@ -466,7 +466,7 @@ Here is a good example, https://github.com/rustdesk/rustdesk/discussions/8999
 # Connection Log or device name on devices page of web console is empty
 Actually it is the same problem as above, [set correct `API` (the same as web console address)](https://github.com/rustdesk/rustdesk/wiki/FAQ#failed-to-log-in-with-custom-client-build-or-public-release-with-wrong-api-settings), you have wrong API settings. 
 
-> Please double confirm the API address used for building the custom client, especially some are built before you configured https or domain etc.
+> Please double confirm the API address used for building the custom client, especially some were built before you configured https or domain etc.
 
 ![image](https://github.com/user-attachments/assets/6531cd18-27b9-4560-928f-eab9e3d8b66a)
 
