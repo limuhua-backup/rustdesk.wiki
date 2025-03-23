@@ -888,6 +888,9 @@ https://x.com/rustdesk/status/1714199082640581039
 
 [you HAVE to use network_mode: "host" to ensure licensing persists](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/installscript/docker/#:~:text=HAVE%20to%20use-,network_mode,-%3A%20%22host%22%20to)
 
+![image](https://github.com/user-attachments/assets/616d31eb-a3cc-4e47-9e68-373404e60933)
+
+
 # Open connection in new window rather than tab
 ![image](https://github.com/user-attachments/assets/5aacd546-7eb9-43a4-b3a8-28bc4301135a)
 
