@@ -905,4 +905,4 @@ Some users have reported issues where custom client tasks remain stuck in a queu
 The custom client is not built on your server—it’s compiled on our build server. Your server communicates with ours via HTTP to request these builds. However, some users’ servers lack direct internet access and rely on a proxy. Unfortunately, this proxy strips critical HTTP header fields, which disrupts communication between the servers. As a result, the custom client fails to function correctly, leaving tasks perpetually queued and preventing the download link from being created.
 
 # Desktop crash after a few minutes
-Try turn off hardware codec please. https://www.reddit.com/r/rustdesk/comments/1h3z7fj/comment/mjicsxh/?context=3
+Try turn off hardware codec please. https://www.reddit.com/r/rustdesk/comments/1h3z7fj/desktop_crash_after_a_few_minutes/
