@@ -801,12 +801,6 @@ After payment, you need to proceed to the web console to activate it manually as
 # SSL/TLS/HTTPS setup with NGINX
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#set-up-https-for-web-console-manually
 
-# WSS and CORS setup for web client V2 preview
-
-https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-secure-wss-support-for-the-id-server-and-relay-server-to-enable-secure-communication-for-the-web-client
-
-https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#9-log-in-to-your-server-from-rustdesk-public-web-client-at-httpsrustdeskcomweb
-
 # Custom2 license has limited connections, but custom license has unlimited
 
 Though custom license has unlimited connections, but it has limited devices, excessive devices will be disabled. Though custom2 has limited connections, but excessive devices won't be disabled, though they can not be assigned to users and no permission control, they can still be accessible, this is ok for casual/one-time/quick support scenario.
@@ -907,9 +901,15 @@ The custom client is not built on your server—it’s compiled on our build ser
 # Desktop crash after a few minutes
 Try turn off hardware codec please. https://www.reddit.com/r/rustdesk/comments/1h3z7fj/desktop_crash_after_a_few_minutes/
 
-# Is web client feature was available in a self-hosted server?
+# Is web client feature was integrated into RusetDesk server pro?
 It is preview version, so not yet. We do not have an ETA yet. You can only use it via https://rustdesk.com/web for now.
 
 # Failed to connect to wss relay server with public web client
 
 https://discord.com/channels/804630702657110016/1159882924494159872/1311145605149622344
+
+# WSS and CORS setup for web client V2 preview
+
+https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-secure-wss-support-for-the-id-server-and-relay-server-to-enable-secure-communication-for-the-web-client
+
+https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#9-log-in-to-your-server-from-rustdesk-public-web-client-at-httpsrustdeskcomweb
