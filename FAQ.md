@@ -918,4 +918,4 @@ The custom client is not built on your server—it’s compiled on our build ser
 Try turn off hardware codec please. https://www.reddit.com/r/rustdesk/comments/1h3z7fj/desktop_crash_after_a_few_minutes/
 
 # Is web client feature was available in a self-hosted server
-It is preview version, so not yet. We do not have an ETA yet.
+It is preview version, so not yet. We do not have an ETA yet. You can only use it via https://rustdesk.com/web for now.
