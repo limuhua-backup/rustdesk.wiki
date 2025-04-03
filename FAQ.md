@@ -913,3 +913,8 @@ https://discord.com/channels/804630702657110016/1159882924494159872/131114560514
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-secure-wss-support-for-the-id-server-and-relay-server-to-enable-secure-communication-for-the-web-client
 
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#9-log-in-to-your-server-from-rustdesk-public-web-client-at-httpsrustdeskcomweb
+
+# When can we get latest custom client version after public release?
+
+I do not think you want to get issue like this https://github.com/rustdesk/rustdesk/issues/11339
+So we always upgrade custom client to newest version later, No ETA yet, but we will try our best. WHen it is ready, we will notify on https://github.com/rustdesk/rustdesk-server-pro/discussions
