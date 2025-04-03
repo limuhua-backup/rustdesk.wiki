@@ -917,4 +917,4 @@ https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#9-log-in-to-your
 # When can we get latest custom client version after public release?
 
 I do not think you want to get issue like this https://github.com/rustdesk/rustdesk/issues/11339
-So we always upgrade custom client to newest version later, No ETA yet, but we will try our best. WHen it is ready, we will notify on https://github.com/rustdesk/rustdesk-server-pro/discussions
+So we always upgrade custom client to newest version later, No ETA yet, but we will try our best. When it is ready, we will notify on https://github.com/rustdesk/rustdesk-server-pro/discussions
