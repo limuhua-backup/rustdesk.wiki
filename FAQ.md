@@ -827,15 +827,30 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/183
 
 # Assign address book
 
-- Assign in the custom client
+- Manually in web console or rustdesk client
+
+- Preset in the custom client
 
 https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#preset-address-book-name--preset-address-book-tag
 
-- Assign in command line
+- Via command line
 
-https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/console/#assign-device-usersgroupsstrategies-to-devices
+https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/console/#assign-device-usersgroupsstrategiesdevicegroup-to-devices
 
-- Bind RootCAs of host to docker container
+# Assign group
+
+- Manually in web console
+
+- Preset in the custom client 
+
+https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#preset-user-name--preset-strategy-name--preset-device-group-name
+
+- Via command line
+
+https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/console/#assign-device-usersgroupsstrategiesdevicegroup-to-devices
+
+
+# Bind RootCAs of host to docker container
 https://github.com/rustdesk/rustdesk-server-pro/issues/99#issuecomment-2674522210
 
 # Easy access mode
