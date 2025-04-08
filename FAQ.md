@@ -717,8 +717,8 @@ Otherwise, please follow below:
 
 The callback is the public URL of the API so `https://[yourservername]/api/oidc/callback` as long as you setup https and a public URL.  The Client ID and secret are part of the Azure application setup steps in [the instructions](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/oidc/azure/)
 
-# What about casual support cases for Pro? 
-We provide this [solution](https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-10083053) if you have some devices that need to be supported occasionally without unattended access.
+# What about casual support cases for Pro?
+We have no way to prevent from casual support devices being added to devices page in web console. But we provide this [solution](https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-10083053) for your case.
 
 # Does the product have an agent that can only receive connection similar to TeamViewer host?
 
