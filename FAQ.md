@@ -944,3 +944,8 @@ privileged: true
 ```
 into the config for both `hbbr` & `hbbs`.
 
+# Update button is missing
+
+Try renaming the exe file to rustdesk-install.exe and run that. It should open up the install dialog.
+
+
