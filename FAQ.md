@@ -961,7 +961,9 @@ Solution: Please change scope from one to sub.
 
 > User: For around 40% of the customers we have, when we connect via RustDesk, we keep getting Rendezvous errors.
 > RustDesk: That's why we put below in our doc. Becaue we got similar reports.
+
 ![image](https://github.com/user-attachments/assets/1ec12faa-d135-40b9-bcbc-60d53b0d821d)
+
 > User: I will change the system to a Linux Server this weekend and test it out.
 > User: Just wanted to thank you as the system is looking a lot more stable.
 
