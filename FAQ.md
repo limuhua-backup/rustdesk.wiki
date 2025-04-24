@@ -971,5 +971,13 @@ Solution: Please change scope from one to sub.
 
 > User: Just wanted to thank you as the system is looking a lot more stable.
 
+# How to use rustdesk.com/web client with self-hosting.
+
+- Point to your server first
+
+![image](https://github.com/user-attachments/assets/efdb3f2e-7baf-4449-8bf2-470f33c77841)
+
+- Set web socket correctly on the server side, https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-secure-wss-support-for-the-id-server-and-relay-server-to-enable-secure-communication-for-the-web-client
+
 
 
