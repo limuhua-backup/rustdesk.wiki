@@ -981,3 +981,6 @@ https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-
 
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#9-log-in-to-your-server-from-rustdesk-public-web-client-at-httpsrustdeskcomweb
 
+# Does ip whitelist supports CIDR?
+
+Yes, we added it, https://github.com/rustdesk/rustdesk/pull/2281
