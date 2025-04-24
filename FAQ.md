@@ -783,6 +783,8 @@ Please follow [this link](https://rustdesk.com/docs/en/self-host/rustdesk-server
 
 It won't generate new license key, it will renew / upgrade your current license.
 
+Go to [self-service license portal](https://rustdesk.com/self-host/account/) with the email you used to buy the license.
+
 ![image](https://github.com/user-attachments/assets/c72bd409-fadb-4b0a-a35c-4529917f5a7d)
 
 
