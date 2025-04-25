@@ -787,11 +787,6 @@ Please follow [this link](https://rustdesk.com/docs/en/self-host/rustdesk-server
 
 It won't generate new license key, it will renew / upgrade your current license.
 
-Go to [self-service license portal](https://rustdesk.com/self-host/account/) with the email you used to buy the license.
-
-![image](https://github.com/user-attachments/assets/c72bd409-fadb-4b0a-a35c-4529917f5a7d)
-
-
 The upgrade will also extend your license expiry to a full year, so you will see the charge higher than your expectation, it is not a bug, and the calculation is correct. Why do we do this? Imagine you only have one day left before your license expires. Upgrading a license with just one day remaining doesn't make much sense. Therefore, for simplicity, we extend it to a full year regardless of how many days are left.
 
 After making the payment, please refresh the license [as below](https://github.com/rustdesk/rustdesk/wiki/FAQ#refresh-license) to activate it.
