@@ -234,9 +234,6 @@ https://github.com/rustdesk/rustdesk/issues/418#issuecomment-1595882547
 
 https://github.com/rustdesk/rustdesk-server/issues/265
 
-# Managed vs unmanaged
-https://www.reddit.com/r/rustdesk/comments/14y6u8c/looking_into_rustdesk_but_have_a_question/
-
 # Keyboard translation modes
 
 >  RustDesk >= 1.2.0
