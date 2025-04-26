@@ -222,10 +222,6 @@ https://ko-fi.com/rustdesk
 
 https://github.com/rustdesk/rustdesk/discussions/966#discussioncomment-6017364
 
-# Hide connection popup
-
-https://github.com/rustdesk/rustdesk/discussions/4424
-
 # White screen on windows
 
 https://github.com/rustdesk/rustdesk/issues/418#issuecomment-1595882547
@@ -615,7 +611,7 @@ Edit:
 >
 > Value data: RunAsInvoker
 
-# Hide cm popup and hide tray
+# Hide connection popup (cm) and hide tray
 
 https://github.com/rustdesk/rustdesk/discussions/6008#discussioncomment-7268951
 
