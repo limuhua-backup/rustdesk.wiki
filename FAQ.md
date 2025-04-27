@@ -984,3 +984,18 @@ https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#9-log-in-to-your
 # Does ip whitelist supports CIDR?
 
 Yes, we added it, https://github.com/rustdesk/rustdesk/pull/2281
+
+# What OSs does privacy mode support?
+
+Windows only so far
+
+# What OSs does remote printer support?
+
+Windows as controlled side only so far
+
+# What are the minimum OS requirements?
+
+MacOS: 10.14
+Windows: 7
+Linux: Ubuntu 18 equivalent, e.g. Debian 9, Fedora 28, openSUSE 15 etc
+Android: Android 7.0
