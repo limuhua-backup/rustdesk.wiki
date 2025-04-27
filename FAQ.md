@@ -996,7 +996,7 @@ Windows as controlled side only so far
 # What are the minimum OS requirements?
 
 MacOS: 10.14
-Windows: 7
+Windows 7+ or Windows Server 2012+
 Linux: Ubuntu 18 equivalent, e.g. Debian 9, Fedora 28, openSUSE 15 etc
 Android: Android 7.0
 
