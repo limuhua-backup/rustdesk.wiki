@@ -999,3 +999,7 @@ MacOS: 10.14
 Windows: 7
 Linux: Ubuntu 18 equivalent, e.g. Debian 9, Fedora 28, openSUSE 15 etc
 Android: Android 7.0
+
+# Can we control iOS?
+
+This is impossible so far since iOS does not allow this.
