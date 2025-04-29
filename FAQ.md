@@ -1003,3 +1003,10 @@ Android: Android 7.0
 # Can we control iOS?
 
 This is impossible so far since iOS does not allow this.
+
+# My new icon does not take effect on Windows when I change the icon of my custom client.
+```
+cd %localappdata%\microsoft\windows\explorer
+del iconcache*
+taskkill /F /IM explorer.exe & start explorer
+```
