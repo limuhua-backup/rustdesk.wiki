@@ -1004,7 +1004,8 @@ Android: Android 7.0
 
 This is impossible so far since iOS does not allow this.
 
-# My new icon does not take effect on Windows when I change the icon of my custom client.
+# The new icon for my custom client does not take effect on Windows after I change it.
+
 ```
 cd %localappdata%\microsoft\windows\explorer
 del iconcache*
