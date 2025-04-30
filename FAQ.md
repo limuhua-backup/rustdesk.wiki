@@ -679,6 +679,9 @@ You need to [upgrade your plan](https://rustdesk.com/docs/en/self-host/rustdesk-
 
 You need to re-enable these devices from the devices page on web console manually after plan upgrade.
 
+![image](https://github.com/user-attachments/assets/3db101fe-e360-4cfb-9a81-a0e31b2c763e)
+
+
 # URI / UNI link
 https://github.com/rustdesk/rustdesk/issues/616#issuecomment-1837468064
 
