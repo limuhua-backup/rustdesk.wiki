@@ -1019,3 +1019,14 @@ cd %localappdata%\microsoft\windows\explorer
 del iconcache*
 taskkill /F /IM explorer.exe & start explorer
 ```
+
+# Duplicate id of cloned system
+
+You can try deleteing below directories.
+
+```
+%AppData%\RustDesk\
+C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk
+```
+
+and reboot the system.
