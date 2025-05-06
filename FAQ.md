@@ -1022,7 +1022,7 @@ taskkill /F /IM explorer.exe & start explorer
 
 # Duplicate id of cloned system
 
-You can try deleteing below directories.
+You can try deleteing below directories (If the machines have different IP).
 
 ```
 %AppData%\RustDesk\
