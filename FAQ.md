@@ -1030,3 +1030,11 @@ C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk
 ```
 
 and reboot the system.
+
+# Authenticate SMTP to Office 365
+
+https://www.reddit.com/r/rustdesk/comments/1kh8f9j/authenticate_smtp_to_office_365/
+
+# Skip the printer driver installation from command
+
+https://rustdesk.com/docs/en/client/windows/msi/#installprinter
