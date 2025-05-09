@@ -1038,3 +1038,10 @@ https://www.reddit.com/r/rustdesk/comments/1kh8f9j/authenticate_smtp_to_office_3
 # Skip the printer driver installation from command
 
 https://rustdesk.com/docs/en/client/windows/msi/#installprinter
+
+# How to know if the connection is encrypted.
+
+There is an icon to indicate if it is encrypted, please hover mouse there, you will see info.
+
+![image](https://github.com/user-attachments/assets/5c07faba-fa5f-4af0-9858-b62ab32fa22b)
+
