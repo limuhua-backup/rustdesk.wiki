@@ -1045,3 +1045,13 @@ There is an icon to indicate if it is encrypted, please hover mouse there, you w
 
 ![image](https://github.com/user-attachments/assets/5c07faba-fa5f-4af0-9858-b62ab32fa22b)
 
+# Unstable connection and "Failed to connect via rendezvous server: Please try later" on Windows server running RustDesk server
+
+I would suggest migrating to a Linux server. We've encountered similar issues with several users who run RustDesk server on Windows servers, and in most cases, the problems were resolved after switching to Linux.
+
+This is one of the reasons we are deprecating support for Windows servers in our [doc](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/installscript/windows/).
+
+![image](https://github.com/user-attachments/assets/07ab02e3-fb85-4ee8-8e17-5584b4e5a4f0)
+
+ 
+
