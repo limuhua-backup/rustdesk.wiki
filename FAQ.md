@@ -956,7 +956,7 @@ Solution: Please change scope from one to sub.
 >
 > I’ve now updated the configuration to use sAMAccountName as the username attribute, and everything is working as expected.
 
-# Rendezvous errors with running RustDesk server on Windows
+# Unstable connection and "Failed to connect via rendezvous server: Please try later" on Windows server running RustDesk server
 
 > User: For around 40% of the customers we have, when we connect via RustDesk, we keep getting Rendezvous errors.
 
@@ -967,6 +967,12 @@ Solution: Please change scope from one to sub.
 > User: I will change the system to a Linux Server this weekend and test it out
 
 > User: Just wanted to thank you as the system is looking a lot more stable.
+
+I would suggest migrating to a Linux server. We've encountered similar issues with several users who run RustDesk server on Windows servers, and in most cases, the problems were resolved after switching to Linux.
+
+This is one of the reasons we are deprecating support for Windows servers in our [doc](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/installscript/windows/).
+
+
 
 # Is web client integrated into RusetDesk server pro?
 
@@ -1044,14 +1050,6 @@ https://rustdesk.com/docs/en/client/windows/msi/#installprinter
 There is an icon to indicate if it is encrypted, please hover mouse there, you will see info.
 
 ![image](https://github.com/user-attachments/assets/5c07faba-fa5f-4af0-9858-b62ab32fa22b)
-
-# Unstable connection and "Failed to connect via rendezvous server: Please try later" on Windows server running RustDesk server
-
-I would suggest migrating to a Linux server. We've encountered similar issues with several users who run RustDesk server on Windows servers, and in most cases, the problems were resolved after switching to Linux.
-
-This is one of the reasons we are deprecating support for Windows servers in our [doc](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/installscript/windows/).
-
-![image](https://github.com/user-attachments/assets/07ab02e3-fb85-4ee8-8e17-5584b4e5a4f0)
 
  
 
