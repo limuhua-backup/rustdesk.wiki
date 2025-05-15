@@ -723,7 +723,7 @@ We have no way to prevent from casual support devices being added to devices pag
 
 The new license model: https://rustdesk.com/pricing#custom2
 
-You can also upgrade to this model in https://rustdesk.com/self-host/account
+You can also upgrade to this model in https://rustdesk.com/self-host/account by following https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-10335560
 
 # Does the product have an agent that can only receive connection similar to TeamViewer host?
 
