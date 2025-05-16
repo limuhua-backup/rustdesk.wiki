@@ -514,6 +514,9 @@ python3 users.py enable --url http://rustdesk.yourcompany.com --token <token> --
 ```
 - Audit logs: please use `/api/audits/conn`, `/api/audits/file`, `/api/audits/alarm`, `/api/audits/console`, only support 'Get' for logs. Avaiable filters are `remote`, `local`, `created_at`, `remote_device_name`, `local_device_name`, same to what you see on the web console.
 
+# Delete devices with API
+
+https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-9082528
 
 # Android "Start on boot" and limitations
 
