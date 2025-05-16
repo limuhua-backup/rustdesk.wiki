@@ -1072,5 +1072,5 @@ Build a custom client with [WebSocket allowed](https://rustdesk.com/docs/en/self
 
 - Follow https://github.com/rustdesk/rustdesk-server-pro/discussions/184 to backup files and sync database on backup server
 - Migrate license to backup server 
-- Change your dns (or reverse proxy, cloudflare etc, since now the Pro can support WebSockets) to backup server
+- Change your dns (or reverse proxy, cloudflare etc) to backup server
 
