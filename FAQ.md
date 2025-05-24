@@ -4,7 +4,7 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 # Apple / Google Store
 - Google Store: We removed ourself from Google Store due to scamming, https://github.com/rustdesk/rustdesk/discussions/5660
 > - Why do you do this?
-> 
+>
 > I know it does not make sense, but it is useful, though we can not control scammers switch to the other tools.
 > - Why don’t other vendors do this?
 >
@@ -722,7 +722,7 @@ Otherwise, please follow below:
 The callback is the public URL of the API so `https://[yourservername]/api/oidc/callback` as long as you setup https and a public URL.  The Client ID and secret are part of the Azure application setup steps in [the instructions](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/oidc/azure/)
 
 # What about casual support cases for Pro?
-But we provide a new [solution (license model)](https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-10083053) for your case.
+We provide a new [solution (license model)](https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-10083053) for your case.
 
 [Excessive devices](https://github.com/rustdesk/rustdesk/wiki/FAQ#managed-devices) in this new license model will not be disabled automatically; however, we have introduced a limit on the number of [concurrent connections](https://github.com/rustdesk/rustdesk/wiki/FAQ#concurrent-connections). Excessive devices cannot be assigned to users or device groups. Additionally, the maximum number of devices that can be included in a single address book is restricted by the total number of managed devices allowed under your license.
 
