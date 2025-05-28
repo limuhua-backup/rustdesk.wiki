@@ -444,8 +444,9 @@ Please go to custom clients of web console, modify `API` below to correct url, e
 
 ![image](https://github.com/user-attachments/assets/6531cd18-27b9-4560-928f-eab9e3d8b66a)
 
-
 Here is a good example, https://github.com/rustdesk/rustdesk/discussions/8999
+
+If you set `21114` as the `https` port, please check https://github.com/rustdesk/rustdesk/discussions/10922#discussioncomment-12336832
 
 # Connection Log or device name on devices page of web console is empty
 Actually it is the same problem as above, [set correct `API` (the same as web console address)](https://github.com/rustdesk/rustdesk/wiki/FAQ#failed-to-log-in-with-custom-client-build-or-public-release-with-wrong-api-settings), you have wrong API settings (please check controlled side for connection log issue). 
