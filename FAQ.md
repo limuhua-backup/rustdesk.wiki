@@ -902,12 +902,6 @@ Here's a notable instance:
 
 > we confirmed with the client about the public key again, it is correct, but they still have key mismtach error. then we connect to their server with our client, we got key mismatch sometimes, and sometime not. The reason is they are running two rustdesk server processes.
 
-Please run `docker ps -a` and `ps aux | grep hbb` as shown below.
-
-In the screenshot, you can observe two `hbbs` processes: one running as a Docker container and the other directly on the host (since June 4th). Please ensure that only one `hbbs` process is running.
-
-![image](https://github.com/user-attachments/assets/78b8fb09-3abe-4776-8019-4b525d63df28)
-
 # RustDesk Service service terminated unexpectedly
 
 https://github.com/rustdesk/rustdesk/discussions/11006
