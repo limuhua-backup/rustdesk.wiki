@@ -258,9 +258,6 @@ When "Translate" is selected, all keys will be transmitted to the remote endpoin
 
 However, this layout mode may cause problems with certain programs such as video games as they use scan code to process the key presses.
 
-![image](https://github.com/user-attachments/assets/fa4120a2-833d-4af6-a280-92de4be2f15b)
-
-
 - Legacy mode
 
 This mode is for compatibility with RustDesk <= 1.1.9.
