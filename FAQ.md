@@ -996,12 +996,11 @@ I would suggest migrating to a Linux server. We've encountered similar issues wi
 
 This is one of the reasons we are deprecating support for Windows servers in our [doc](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/installscript/windows/).
 
-
-
 # Is web client integrated into RusetDesk server pro?
 
-It is preview version, so not yet. We do not have an ETA yet. You can only use it via https://rustdesk.com/web for now.
-# How to use rustdesk.com/web client with self-hosting.
+Yes, it is integrated, but it requires the $39.90/month plan or higher. Once the Pro server is installed, you can access the web client via `https://<your-server-pro-dns>/web`.
+
+For example, if your web console is `https://rustdesk.hello.com/static/index.html`, your web client will be `https://rustdesk.hello.com/web`.
 
 - Point to your server first
 
