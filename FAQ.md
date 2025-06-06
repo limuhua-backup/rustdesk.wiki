@@ -56,7 +56,7 @@ e.g.
 port=123456
 ```
 
-You can also put them in .env file under the same directory of hbbs/hbbr. hbbs/hbbr reads .env file no matter if you specify -c. 
+You can also put them in .env file under working directory. `hbbs`/`hbbr` reads .env file no matter if you specify -c. 
 ![image](https://user-images.githubusercontent.com/71636191/173327939-4ed089cc-81bc-416a-a22e-6abc2791cfc4.png)
 
 # Change id, addressbook/api/login and web console?
