@@ -897,7 +897,7 @@ We do not have password-less easy access mode for the time being yet. This mode 
 
 Then on the controlling side, you can use [default-connect-password option](https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#default-connect-password)
 
-Or use preset password in address book and share in your team.
+Or use preset password (also for controlling, not for being controlled) in address book and share in your team.
 
 ![image](https://github.com/user-attachments/assets/04c64a70-4fd0-4cd8-8454-a7e31bb46b72)
 
