@@ -712,7 +712,9 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/414
 
 You need to [upgrade your plan](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#renewupgrade-license) for more devices, or https://github.com/rustdesk/rustdesk-server-pro/discussions/182
 
-You need to re-enable these devices from the devices page on web console manually after plan upgrade.
+Do not forget to [refresh your license](https://github.com/rustdesk/rustdesk/wiki/FAQ#refresh-license) after upgrade is done.
+
+Then you need to re-enable these devices from the devices page on web console manually.
 
 ![image](https://github.com/user-attachments/assets/b21d9fae-f3d2-4e42-b1d8-9611d7fdba51)
 
