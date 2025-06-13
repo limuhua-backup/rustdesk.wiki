@@ -1090,7 +1090,10 @@ taskkill /F /IM explorer.exe & start explorer
 
 # Duplicate id of cloned system
 
-You can try deleteing below directories (If the machines have different IP).
+Change id from client (Pro only).
+![image](https://github.com/user-attachments/assets/9ffada58-48d5-4ae3-96f0-e26006f4ada0)
+
+Or you can try deleteing below directories (If the machines have different IP).
 
 ```
 %AppData%\RustDesk\
