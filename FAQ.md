@@ -838,7 +838,7 @@ After payment, you need to proceed to the web console to activate it manually as
 # SSL/TLS/HTTPS setup with NGINX
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#set-up-https-for-web-console-manually
 
-This video tutorial https://www.youtube.com/watch?v=MclmfYR3frk also cover this.
+This video tutorial https://www.youtube.com/watch?v=MclmfYR3frk also covers this.
 
 # Custom2 license has limited connections, but custom license has unlimited
 
