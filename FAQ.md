@@ -802,7 +802,7 @@ curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain w
 
 > User: Thanks, we’ve been able to resolve the issue and the server seems to be working without problem now.
  
-# Bind RootCAs (SSL/TLS) of host to docker container
+# Bind RootCAs (SSL/TLS) of host to Docker container
 https://github.com/rustdesk/rustdesk-server-pro/issues/99#issuecomment-2674522210
 
 # Windows 10 opens the software with a white screen and no content (monitor/display turned off)
