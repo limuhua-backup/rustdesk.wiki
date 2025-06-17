@@ -359,8 +359,7 @@ https://github.com/rustdesk/rustdesk/discussions/6398#discussioncomment-9065991
 
 # Connecting
 
-- Ensure your relay server (`hbbr` which uses TCP `21117` port) is running on the same server of `hbbs`.
-- Ensure the controlled side can connect to `hbbs` with tcp `21116` port (`telnet server-ip 21116`)
+Ensure your relay server (`hbbr` which uses TCP `21117` port) is running on the same server of `hbbs`.
 
 ![image](https://github.com/user-attachments/assets/90c51c37-8ec4-4bcf-96e3-e8d21b60c878)
 
@@ -411,6 +410,8 @@ Above may not work in some distro or gnome version, here is fix (may be not prop
 https://github.com/rustdesk/rustdesk/issues/6192#issuecomment-1848358333
 
 # Failed to connect via rendezvous server: Please try later
+
+Ensure the controlled side can connect to `hbbs` with tcp `21116` port (`telnet server-ip 21116`)
 
 https://github.com/rustdesk/rustdesk/issues/388#issuecomment-1915892570
 
