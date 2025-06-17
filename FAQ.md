@@ -1062,6 +1062,7 @@ To enable the self-hosted web client, you must configure your reverse proxy to s
 Failure case:
 
 > User: I followed the steps in the instructions (configure wss in nginx config) but still get the same error.
+>
 > RustDesk: If you configured relay server in web console (Setting -> Relay page) as `<ip>:21117`, or configured relay server on controlled side with `<ip>:21117`, or ran `hbbs` like this `hbbs -r <ip>:21117`, Please remove them.
 
 
