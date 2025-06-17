@@ -1067,9 +1067,9 @@ Failure case:
 >
 > User: I followed the steps in the instructions but still get the same error.
 >
-> RustDesk: If you configured relay server in web console (Setting -> Relay page) as `<ip>:21117`, or configured relay server on controlled side with `<ip>:21117`, or ran `hbbs` like this `hbbs -r <ip>:21117`, Please remove these `<ip>:21117`, they are useless now.
-
-
+> RustDesk: If you configured relay server in web console (Setting -> Relay page) as `<ip>:21117`, or configured relay server on controlled side with `<ip>:21117`, or ran `hbbs` like this `hbbs -r <ip>:21117`, Please remove them.
+>
+> User: Thanks, it worked.
 
 # How to use rustdesk.com/web client with self-hosting.
 - Point to your server first
