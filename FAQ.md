@@ -211,6 +211,11 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/ce224ff8-16cf-4d7e-9277-c106c08a927a)
 
+# logs of `hbbs` and `hbbr` (RustDesk Server)
+
+If you install with `install.sh` or deb, the logs files are `hbbr.log` and `hbbs.log` under `/var/log/rustdesk-server/`. 
+
+If you install with `Docker`, please run `docker logs hbbs` and `docker logs hbbr`
 
 # Wayland
 Wayland is experimentally supported in nightly build (1.2), but with some limitations.
@@ -1198,9 +1203,3 @@ LIMIT_SPEED=64
 
 or higher values you want.
 Then restart the container. You can see the change from the [logs of `hbbr`](https://github.com/rustdesk/rustdesk/wiki/FAQ#logs-of-hbbs-and-hbbr-rustdesk-server).
-
-# logs of `hbbs` and `hbbr` (RustDesk Server)
-
-If you install with `install.sh` or deb, the logs files are `hbbr.log` and `hbbs.log` under `/var/log/rustdesk-server/`. 
-
-If you install with `Docker`, please run `docker logs hbbs` and `docker logs hbbr`
