@@ -1192,7 +1192,7 @@ LIMIT_SPEED=64
 or higher values you want.
 Then restart the container. You can see the change from the [logs of `hbbr`](https://github.com/rustdesk/rustdesk/wiki/FAQ#logs-of-hbbs-and-hbbr-rustdesk-server).
 
-You can also set environment variables in Docker Compose as described here: https://docs.docker.com/compose/how-tos/environment-variables/set-environment-variables/.
+You can also set environment variables in Docker Compose as described here (for `hbbr` only): https://docs.docker.com/compose/how-tos/environment-variables/set-environment-variables/.
 
 e.g.
 
