@@ -1224,3 +1224,10 @@ services:
       LIMIT_SPEED: 64
 ```
 
+then
+
+```
+docker compose down
+docker compose up -d
+```
+
