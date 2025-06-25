@@ -1231,3 +1231,5 @@ docker compose down
 docker compose up -d
 ```
 
+`docker compose restart` won't apply the change of compose file.
+
