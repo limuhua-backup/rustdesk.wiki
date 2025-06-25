@@ -1220,7 +1220,7 @@ services:
   hbbr:
     ...
     environment:
-      SINGLE_BANDWIDTH: 128
+      SINGLE_BANDWIDTH: 256
       LIMIT_SPEED: 64
 ```
 
