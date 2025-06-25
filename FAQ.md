@@ -1201,7 +1201,7 @@ You can create a .env file under the working directory of `hbbs`/`hbbr` process.
 add below lines to .env
 
 ```
-SINGLE_BANDWIDTH=64
+SINGLE_BANDWIDTH=256
 LIMIT_SPEED=64
 ```
 
