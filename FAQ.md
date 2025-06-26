@@ -1254,3 +1254,7 @@ docker compose up -d
 
 `docker compose restart` won't apply the change of compose file.
 
+# Windows connect to specific RDP Session
+
+https://x.com/rustdesk/status/1759445426267189273
+
