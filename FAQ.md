@@ -949,10 +949,9 @@ Or use preset password (also for controlling, not for being controlled) in addre
 
 # Key mismatch
 
-This occurs when the `ID/Relay Server` **key** under `Settings` -> `Network` in the RustDesk client does not match the **public key** found in the `Setting` -> `Key` section of the RustDesk Pro web console (or you can check the `ed_id25519.pub` file on server side).
+This occurs when the `ID/Relay Server` `key` (this key is not the `license key`) under `Settings` -> `Network` in the RustDesk client does not match the `public key` found in the `Setting` -> `Key` section of the RustDesk Pro web console (or you can check the `ed_id25519.pub` file on server side).
 
 ![image](https://github.com/user-attachments/assets/ebe98088-7f6f-4814-8003-a0b7365b17dc)
-
 
 There are some cases which might help you.
 
