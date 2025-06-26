@@ -321,7 +321,7 @@ Ensure your relay server (`hbbr` which uses TCP `21117` port) is running on the 
 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/5e16205d-c509-497a-bada-195291337f5e)
 
-- Check if your relay server (`hbbr`/21117) is using the same key as `hbbs` (also ensure the controlled side uses correct key). You can see some errors related to connection to relay server in https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs on controlled side.
+- Check if your relay server (`hbbr`) is using the same key as `hbbs` (also ensure the controlled side uses correct key). You can see some errors related to connection to relay server in https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs on controlled side.
 
 ```
 [2025-06-06 14:02:38.370839 +08:00] INFO [src\rendezvous_mediator.rs:421] create_relay requested from 12.23.45.67:23108, relay_server: 150.109.58.178:21117, uuid: 2f9ec2fc-2f0e-4002-8e81-eb0eb1241d0b, secure: true
