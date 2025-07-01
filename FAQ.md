@@ -1258,3 +1258,7 @@ docker compose up -d
 
 https://x.com/rustdesk/status/1759445426267189273
 
+# HIPPA compliance
+
+https://www.reddit.com/r/rustdesk/comments/1lo9rlq/hippa_compliance/
+
