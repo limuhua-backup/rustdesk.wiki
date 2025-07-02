@@ -1262,3 +1262,9 @@ https://x.com/rustdesk/status/1759445426267189273
 
 https://www.reddit.com/r/rustdesk/comments/1lo9rlq/hippa_compliance/
 
+# screen is white when start certain tools with Nvidea cards (ok if turning off nvidia cards)
+
+You can try turn off `Capture Display with DirectX` on controlled side, which can be seen on `Settings` -> `General` -> `Other`. You can also disable this with custom client, https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#enable-directx-capture
+
+
+
