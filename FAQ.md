@@ -795,6 +795,9 @@ For Example we have support Agent A who is talking to Customer C and Now Agent B
 https://community.teamviewer.com/English/discussion/10470/the-maximum-number-of-your-concurrent-teamviewer-sessions-has-been-reached
 
 # Concerned about managed devices and quick support
+
+https://github.com/rustdesk/rustdesk/wiki/FAQ#does-the-product-have-an-agent-that-can-only-receive-connection-similar-to-teamviewer-host
+
 https://github.com/rustdesk/rustdesk/wiki/FAQ#managed-devices
 
 https://github.com/rustdesk/rustdesk/wiki/FAQ#what-about-casual-support-cases-for-pro
