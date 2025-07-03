@@ -1280,7 +1280,7 @@ A user can access the remote device if any below one:
 - The login user has the permission to access the device's device group
 - The login user's user group has the permission to access the device's device group
 
-If you do not ensure it, please send below screenshots to support.
+If you do not ensure it, please send below screenshots to us.
 
 - The remote device on `Devices` page on web console.
 - The login user (controlling side) on `Users` page on web console
