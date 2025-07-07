@@ -654,6 +654,7 @@ The final reason is related to the user's cloud provider.
 - Case 3:
 
 If you run container (Docker etc), there might be DNS problem with container, https://github.com/rustdesk/rustdesk-server-pro/issues/136.
+https://www.reddit.com/r/docker/comments/1b0q9vd/set_dns_for_docker_container/
 
 - Case 4:
 Some users encountered TLS issue on Windows server, we would suggest you switch to Linux. RustDesk server is deprecated running on Window, We know nothing about Windows server.
