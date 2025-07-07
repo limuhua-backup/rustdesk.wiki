@@ -604,7 +604,7 @@ If your `app` file is transfered from telegram or some other tools, the metadata
 
 https://github.com/rustdesk/rustdesk/discussions/8593
 
-# Deploy on macOS
+# Deploy on macOS (permission configuration)
 
 https://github.com/rustdesk/rustdesk/discussions/7762
 
