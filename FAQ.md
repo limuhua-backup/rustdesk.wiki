@@ -604,6 +604,10 @@ If your `app` file is transfered from telegram or some other tools, the metadata
 
 https://github.com/rustdesk/rustdesk/discussions/8593
 
+# Deploy on macOS
+
+https://github.com/rustdesk/rustdesk/discussions/7762
+
 # `Unlock security settings` not work on some Linux
 
 https://github.com/rustdesk/rustdesk/issues/2756#issuecomment-2294775234
@@ -1291,4 +1295,3 @@ If you do not ensure it, please send below screenshots to us.
 - The login user (controlling side) on `Users` page on web console
 - The device group (the remote device is assigned to if the device does have device gorup) on `Groups` -> `Device Groups` page.
 - The user group (the login user is assigned to if the user has user group) on `Groups` -> `User Groups` page.
-
