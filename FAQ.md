@@ -1349,3 +1349,7 @@ rem RustDesk does not autostart properly on some computers. Changing to delayed-
 sc config rustdesk start= delayed-auto
 pause
 ```
+
+# Black application window on MacOS (Monterey) running on non-metal hardware through OCLP
+
+https://github.com/rustdesk/rustdesk/discussions/12318
