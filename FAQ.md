@@ -390,7 +390,7 @@ Try out [force relay](https://github.com/rustdesk/rustdesk/wiki/FAQ#force-relay)
 - https://github.com/rustdesk/rustdesk-server-pro/discussions/386#discussioncomment-10631971
 - The controlled side is configured with wrong key 
 
-Please check [access logs](https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs) on the controlled side, along with the `hbbs` and `hbbr` logs; you can find more clues.
+Please check [access logs](https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs) on the controlled side, along with the [`hbbs` and `hbbr` logs](https://github.com/rustdesk/rustdesk/wiki/FAQ#logs-of-hbbs-and-hbbr-rustdesk-server); you can find more clues.
 
 - One user had below error in their access log sometimes. There seems complex networking problem between the pc and the `hbbr` server. Later he resolved this by migrating `hbbs/hbbr` to another machine.
 
