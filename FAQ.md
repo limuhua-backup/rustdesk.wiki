@@ -149,7 +149,9 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
   - Installed:
     - Controlled side: `~/Library/Logs/RustDesk/server/RustDesk_rCURRENT.log`
     - Control side: `~/Library/Logs/RustDesk/RustDesk_rCURRENT.log`
-- Linux: `/root/.local/share/logs/RustDesk/server/` or `~/.local/share/logs/RustDesk/server/`
+- Linux:
+    - Controlled side: `~/.local/share/logs/RustDesk/server/RustDesk_rCURRENT.log`
+    - Control side: ``~/.local/share/logs/RustDesk/RustDesk_rCURRENT.log`
 - Windows: 
   - Portable: `%AppData%\RustDesk\log\RustDesk_rCURRENT.log`
   - Installed: 
