@@ -1400,3 +1400,7 @@ https://github.com/rustdesk/rustdesk/discussions/12318
 Move mouse to the info icon on the header, you can choose to hide username.
 
 <img width="320" height="166" alt="image" src="https://github.com/user-attachments/assets/f70462b6-673e-4e21-ab06-b8bdbfd5f86b" />
+
+# error returned from database: (code: 5) database is locked #271
+
+https://github.com/rustdesk/rustdesk-server-pro/discussions/271#discussioncomment-9855954
