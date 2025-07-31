@@ -1209,7 +1209,7 @@ Failure case:
 
 https://discord.com/channels/804630702657110016/1159882924494159872/1311145605149622344
 
-# WSS and CORS setup for web client V2 preview
+# WSS and CORS setup for web client
 
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-secure-wss-support-for-the-id-server-and-relay-server-to-enable-secure-communication-for-all-platforms
 
