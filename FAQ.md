@@ -693,6 +693,8 @@ It pings rustdesk.com on port 443 (outbound) daily. If the ping fails, it retrie
 
 # Unable to Validate License (Failed to update license)
 
+Please go to "Settings" -> "License" page on web console, then click on "Edit" and "Ok", you will see the license validation error.
+
 - Case 1:
 
 ![image](https://github.com/user-attachments/assets/3110c6d6-8dab-40ff-886e-b5c40b68e3aa)
