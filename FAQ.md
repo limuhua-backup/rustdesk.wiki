@@ -1081,7 +1081,8 @@ taskkill /F /IM explorer.exe & start explorer
 
 # When can we get latest custom client version after public release?
 
-I do not think you want to get issue like this https://github.com/rustdesk/rustdesk/issues/11339
+Here is a discussion regarding this, https://github.com/rustdesk/rustdesk-server-pro/discussions/463#discussioncomment-11416450
+
 So we always upgrade custom client to newest version later, No ETA yet, but we will try our best. When it is ready, we will notify on https://github.com/rustdesk/rustdesk-server-pro/discussions
 
 
