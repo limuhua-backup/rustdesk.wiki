@@ -1405,3 +1405,7 @@ Move mouse to the info icon on the header, you can choose to hide username.
 # error returned from database: (code: 5) database is locked #271
 
 https://github.com/rustdesk/rustdesk-server-pro/discussions/271#discussioncomment-9855954
+
+# Install without desktop shortcuts
+
+`msiexec /i rustdesk.msi /quiet DESKTOPSHORTCUTS=0`
