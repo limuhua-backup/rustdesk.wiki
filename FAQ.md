@@ -1423,3 +1423,7 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/271#discussioncommen
 # Install without desktop shortcuts
 
 `msiexec /i rustdesk.msi /quiet DESKTOPSHORTCUTS=0`
+
+# RustDesk server Pro on Windows server is deprecated
+
+The executable (`hbbs`/`hbbr`) is still maintained. We marked it as deprecated only because our support team lacks experience with Windows Server, which means we cannot provide effective assistance if you encounter any environment-related issues on Windows Server. If you are proficient with Windows Server, you can continue using it. Otherwise, we recommend switching to Linux for better support.
