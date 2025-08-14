@@ -1427,3 +1427,9 @@ The executable (`hbbs`/`hbbr`) is still maintained. We marked it as deprecated o
 > User: My best guess is that the reason this worked is because we have an IIS reverse proxy in between the Internet and our Internal Linux server running Rust Desk. The reverse proxy was able verify the cert to create a secure connection between reverse proxy and the Linux server but when the iOS app was connecting directly to the Linux server on the local network if could not verify the cert. The odd part is the Desktop App, Self Hosted Web preview, and the iOS web browser all had no issue without the full chain and worked fine with just the cert. 
 
 <img width="1319" height="713" alt="image" src="https://github.com/user-attachments/assets/8b5550a9-4e5c-4cff-a261-35ad40f93f8b" />
+
+# How to restart (reboot) remote device?
+
+Please right click on the tab, you will see it as below
+
+![image](https://github.com/user-attachments/assets/54977b2c-8797-468c-a6d7-1383ba26f56f)
