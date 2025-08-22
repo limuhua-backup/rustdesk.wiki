@@ -1454,3 +1454,8 @@ Please right click on the tab, you will see it as below
 > 
 > User: I don’t remember where I ever saw the relay being 21114, but that might have been something I set for testing and forgot to remove at any stage beyond that.
 > Hopefully my mishap will help others with similar issues in the future, in case it happens again.
+
+# I try to compile the client, but I get this error: “Failed to create: Payload Too Large”
+
+Ensure you do not use too large file as the logo and icon.
+
