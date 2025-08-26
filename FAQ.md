@@ -1478,3 +1478,11 @@ Please right click on the tab, you will see it as below
 
 Ensure you do not use too large file as the logo and icon.
 
+# hostname change
+
+we use Rustdesk with selfhosted Rustdesk Pro Server. If we change a hostname of a pc, the hostname doesnt refresh in the rustdesk client overview.
+
+<img width="217" height="134" alt="image" src="https://github.com/user-attachments/assets/f269afd3-98b1-4056-b96f-4c6059eaea33" />
+
+> This is expected. The hostname can only be changed once. After that, you need to modify it through the web console. If we allowed further local changes, they would overwrite the hostname set in the web console.
+
