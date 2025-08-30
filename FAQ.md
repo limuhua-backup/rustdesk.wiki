@@ -1443,7 +1443,7 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/271#discussioncommen
 
 # Install without desktop shortcuts
 
-`msiexec /i rustdesk.msi /quiet DESKTOPSHORTCUTS=0`
+`msiexec /i rustdesk.msi /quiet DESKTOPSHORTCUTS=0 STARTMENUSHORTCUT=0 PRINTER=0`
 
 # RustDesk server Pro on Windows server is deprecated
 
