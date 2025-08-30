@@ -1490,3 +1490,7 @@ we use Rustdesk with selfhosted Rustdesk Pro Server. If we change a hostname of 
 # Authenticate administrator terminal with an Entra Joined Device Local Administrator 
 
 https://github.com/rustdesk/rustdesk/discussions/12767#discussioncomment-14259970
+
+# Audio not heard from Win11 because of Voicemeter
+
+https://github.com/rustdesk/rustdesk/issues/2018#issuecomment-3239374964
