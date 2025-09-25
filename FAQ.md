@@ -752,7 +752,12 @@ curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain w
 
 - Case 5:
 
-It was tailscale needing reauthentication on the debian VPS.  Because it's 100.100.100.100 magic dns was first in the dns list it kept failing before it tried the regular dns.  Disabled the need to reauthenticate that node and problem solved.  
+It was tailscale needing reauthentication on the debian VPS.  Because it's 100.100.100.100 magic dns was first in the dns list it kept failing before it tried the regular dns.  Disabled the need to reauthenticate that node and problem solved. 
+
+- Case 6: 
+
+> You can close my ticket. It was my firewall blocking the license server IP.
+ 
 
 # Hide connection popup (cm) and hide tray
 
