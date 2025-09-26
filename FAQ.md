@@ -591,6 +591,8 @@ You probably have one of below mistakes.
 
 For further diagnose, please check the logs on the controlled device for entries similar to `DEBUG [src/server/connection.rs:1103]` error sending request for url. The log file path can be found here: https://github.com/rustdesk/rustdesk/wiki/FAQ#access-logs.
 
+Another extreme case is when the user cannot see devices on the devices page for some time, yet they can still connect. Later, the user discovered the server was in an unstable condition. After redeploying on a new server, everything worked fine.
+
 # Unexpected character when log in
 
 ![image](https://github.com/user-attachments/assets/be242a81-298c-43c5-a9c3-c165aeb6600e)
