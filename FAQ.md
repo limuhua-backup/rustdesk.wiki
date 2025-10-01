@@ -988,6 +988,11 @@ https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#set-up-https-for
 
 This video tutorial https://www.youtube.com/watch?v=MclmfYR3frk also covers this.
 
+# SSL/TLS/HTTPS setup with Caddy
+Please choose to use NGINX first since our support does not know Caddy, but here is an example from contributors.
+
+https://github.com/tommyvange/RustDeskPro-WSS
+
 # Migrate license to another machine
 The license can only be used on one machine, but you can migrate it to another machine if current machine gets down, https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#invoices-license-retrieval-and-migration
 
