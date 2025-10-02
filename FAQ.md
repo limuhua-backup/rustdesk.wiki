@@ -659,6 +659,10 @@ Example: https://github.com/rustdesk/rustdesk/pull/12989
 
 https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-9082528
 
+# Android - Restart Screen Capture service on boot 
+
+https://github.com/rustdesk/rustdesk/discussions/1330
+
 # Android "Start on boot" and limitations
 
 https://github.com/rustdesk/rustdesk/issues/3533#issuecomment-1490065448
@@ -1545,5 +1549,3 @@ https://learn.microsoft.com/en-us/answers/questions/1253847/how-to-enable-tls-1-
 We use "native-tls" for better TLS support. We have to wait for a better solution at the lower level.
 
 https://github.com/rustdesk/rustdesk-server-pro/issues/189
-
- 
