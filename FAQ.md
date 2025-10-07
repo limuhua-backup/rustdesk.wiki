@@ -578,7 +578,7 @@ Here is a good example, https://github.com/rustdesk/rustdesk/discussions/8999
 If you set `21114` as the `https` port, please check https://github.com/rustdesk/rustdesk/discussions/10922#discussioncomment-12336832
 
 # Connection Log or device name on devices page of web console is empty
-Actually it is the same problem as above, [set correct `API` (the same as web console address)](https://github.com/rustdesk/rustdesk/wiki/FAQ#failed-to-log-in-with-custom-client-build-or-public-release-with-wrong-api-settings), you have wrong API settings (please check controlled side for connection log issue). 
+Actually it is the same problem as above, [set correct `API` (the same as web console address)](https://github.com/rustdesk/rustdesk/wiki/FAQ#failed-to-log-in-with-custom-client-build-or-public-release-with-wrong-api-settings), you have wrong API settings. 
 
 The simplest way to verify the API configuration is to log in on client and check if you encounter any error messages as https://github.com/rustdesk/rustdesk/wiki/FAQ#failed-to-log-in-with-custom-client-build-or-public-release-with-wrong-api-settings
 
