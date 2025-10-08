@@ -918,8 +918,6 @@ We provide a new [solution (license model)](https://github.com/rustdesk/rustdesk
 
 [Excessive devices](https://github.com/rustdesk/rustdesk/wiki/FAQ#managed-devices) in this new license model will not be disabled automatically; however, we have introduced a limit on the number of [concurrent connections](https://github.com/rustdesk/rustdesk/wiki/FAQ#concurrent-connections). Excessive devices cannot be assigned to users or device groups. Additionally, the maximum number of devices that can be included in a single address book is restricted by the total number of managed devices allowed under your license.
 
-To prevent from casual support devices being added to devices page in web console, please check https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#register-device
-
 The new license model: https://rustdesk.com/pricing#custom2
 
 You can also upgrade to this model in https://rustdesk.com/self-host/account by following https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-10335560
