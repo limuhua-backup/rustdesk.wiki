@@ -1064,6 +1064,9 @@ Or use preset password (also for controlling, not for being controlled) in addre
 
 ![image](https://github.com/user-attachments/assets/04c64a70-4fd0-4cd8-8454-a7e31bb46b72)
 
+Or use a address book level preset password.
+
+![image](https://github.com/user-attachments/assets/962deec5-e919-4a00-9a82-e463874d96e0)
 
 # RustDesk Service does not start automatically
 > User: When I start either the RustDesk Custom Client or the normal Client, I have to manually start the RustDesk Service every time. `"C:\Program Files\RustDesk-Persch\rustdesk-persch.exe" --install-service`. Is there a better workaround available?
