@@ -922,6 +922,8 @@ The new license model: https://rustdesk.com/pricing#custom2
 
 You can also upgrade to this model in https://rustdesk.com/self-host/account by following https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-10335560
 
+In addition, if you do not want to see these devices in web console, please check https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#register-device
+
 # License models
 
 We have two license models.
