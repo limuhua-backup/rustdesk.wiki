@@ -775,9 +775,9 @@ curl: (60) schannel: SEC_E_UNTRUSTED_ROOT (0x80090325) - The certificate chain w
 > curl -X POST https://rustdesk.com/api/lic/license/check -H "Content-Type: application/json" -d "{}"
 > 
 > curl: (60) SSL certificate problem: self-signed certificate in certificate chain More details here: https://curl.se/docs/sslcerts.html curl failed to verify the legitimacy of the server and therefore could not establish a secure connection to it. To learn more about this situation and how to fix it, please visit the web page mentioned above.
-
-Cause:
-> the issue was coming from our Fortinet firewall.
+> 
+> Cause:
+> > the issue was coming from our Fortinet firewall.
 
 - Case 5:
 
