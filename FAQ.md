@@ -530,7 +530,7 @@ https://github.com/rustdesk/rustdesk/discussions/3980#discussioncomment-11172341
 
 # `--assign` command line
 
-https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/console/#assign-device-usersgroupsstrategiesdevicegroup-to-devices
+https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/console/#assign-via-token-from-command-line
 
 # Command line output on Windows
 By default `rustdesk.exe` in command line on Windows has no output, you have to run it like below.
