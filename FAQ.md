@@ -1581,3 +1581,7 @@ https://learn.microsoft.com/en-us/answers/questions/1253847/how-to-enable-tls-1-
 We use "native-tls" for better TLS support. We have to wait for a better solution at the lower level.
 
 https://github.com/rustdesk/rustdesk-server-pro/issues/189
+
+# Occasional artifacts on screen on Linux（tearing with NVIDIA)
+
+https://github.com/rustdesk/rustdesk/issues/6857#issuecomment-2307048568
