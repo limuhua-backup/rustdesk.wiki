@@ -1288,8 +1288,7 @@ Failure case:
 
 ![image](https://github.com/user-attachments/assets/efdb3f2e-7baf-4449-8bf2-470f33c77841)
 
-- Set web socket correctly on the server side, https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-secure-wss-support-for-the-id-server-and-relay-server-to-enable-secure-communication-for-the-web-client
-
+- Set web socket correctly on the server side, https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/faq/#8-add-websocket-secure-wss-support-for-the-id-server-and-relay-server-to-enable-secure-communication-for-all-platforms
 # Failed to connect to wss relay server with public web client
 
 https://discord.com/channels/804630702657110016/1159882924494159872/1311145605149622344
