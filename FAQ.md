@@ -1585,3 +1585,7 @@ https://github.com/rustdesk/rustdesk-server-pro/issues/189
 # Occasional artifacts on screen on Linux（tearing with NVIDIA)
 
 https://github.com/rustdesk/rustdesk/issues/6857#issuecomment-2307048568
+
+# Device list on web console
+
+For normal non-admin user, the device list on web console only shows devices assigned to the user directly, rather than accessible devices (via device group / user group ). If you want to see all accessible devices, please check it on rustdesk client.
