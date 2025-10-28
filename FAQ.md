@@ -1195,6 +1195,8 @@ It is also possible that your WAF blocks certain requests, e.g. `GET`.
 > RustDesk: It is quite strange, I can see your build is successful on our side. But you failed to query the status. Could you try to build a macOS custom client? If the same issue?
 >
 > User: It is now ok in another browser and device.
+>
+> Conclusion: it seems `React` does not work well on some browsers. Refresing browser might also skip "Build timeout" error for this case.
 
 
 
