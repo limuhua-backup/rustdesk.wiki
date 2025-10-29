@@ -655,7 +655,6 @@ https://github.com/rustdesk/rustdesk/discussions/2889#discussioncomment-6514549
 
 Please create a token (check above link for devices) with `Read and write` of `user/device/audit/ab` `Permission` first.
 
-- General: https://github.com/rustdesk/rustdesk/discussions/5834#discussioncomment-7119453
 - Devices: https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/devices.py
 
 Example: https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-9083837
