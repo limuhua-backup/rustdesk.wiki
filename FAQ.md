@@ -940,8 +940,6 @@ It's the same as the so called channels with teamviewer. Here is how TeamViewer 
 
 For example, on one machine A, you can connect to B, C, D, etc., at the same time without limitation. Each outgoing connection in this case is a session, and all of these sessions together are called one channel; unlimited concurrent outgoing sessions are allowed on one machine or in one channel. However, you cannot establish a new connection from B to C while there is an outgoing connection on A at the same time if your license allows only one concurrent connection.
 
-For Example we have support Agent A who is talking to Customer C and Now Agent B wants to communicate with Customer D when Agent A is Connected to Customer C, Then How many concurrent connection do we need? You need 2.
-
 A connects to machine 1, 2, 3 at the same time, it is one channel, one current connection is ok.
 
 A，B, C connect to machine 1 at the same time, it is 3 channels, 3 concurrent connections are required.
