@@ -1516,9 +1516,11 @@ A user can access the remote device if any below one:
 - The login user has the permission to access the device's device group
 - The login user's user group has the permission to access the device's device group
 
-If the remote devices is not assigned to any user or devcie group, please check below option on `Setting` -> `Others` page in web console.
+If the remote device is not assigned to any user or device group, login is not required, unless you enable the options below on the web console under `Settings` → `Others`.
 
 ![image](https://github.com/user-attachments/assets/510492e3-1c93-496d-a877-08be05880c14)
+
+![image](https://github.com/user-attachments/assets/298ff39c-f7bd-4587-b663-c4eebdbb27b0)
 
 
 If you do not ensure it, please send below screenshots to us.
