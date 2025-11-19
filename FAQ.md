@@ -676,6 +676,19 @@ Example: https://github.com/rustdesk/rustdesk/pull/12989
 
 Example: https://github.com/rustdesk/rustdesk/pull/12989
 
+- Strategy: https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/strategy.py (Pro version >= 1.7.2)
+
+Example: https://github.com/rustdesk/rustdesk/pull/13453
+
+- Device group: https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/device_group.py.py (Pro version >= 1.7.2)
+
+Example: https://github.com/rustdesk/rustdesk/pull/13453
+
+- User group: https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/user_group.py.py (Pro version >= 1.7.2)
+
+Example: https://github.com/rustdesk/rustdesk/pull/13453
+
+
 
 # Delete devices with API
 
