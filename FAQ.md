@@ -771,7 +771,7 @@ User 2:
 > I forgot that on the host vlan there was geoblocking active on the firewall. I whitelisted the ip address and now it's working.
 
 User 3:
-> Thanks to the URL, I found the block in my firewall.
+> Thanks to the URL (`https://rustdesk.com/api/lic/license/check`), I found the block in my firewall.
 
 - Case 2: 
 
