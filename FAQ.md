@@ -999,8 +999,6 @@ A，B, C connect to machine 1 at the same time, it is 3 channels, 3 concurrent c
 
 You need 4 concurrent connections for the above case.
 
-A connects to machine 1, B connects to machine 2, C connects to machine 3, at the same time, it is also 3 channels, 3 concurrent connections are required.
-
 https://community.teamviewer.com/English/discussion/10470/the-maximum-number-of-your-concurrent-teamviewer-sessions-has-been-reached
 
 # Concerned about managed devices and quick support
