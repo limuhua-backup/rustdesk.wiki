@@ -1105,6 +1105,11 @@ Please choose to use NGINX first since our support does not know Caddy, but here
 
 https://github.com/tommyvange/RustDeskPro-WSS
 
+# SSL/TLS/HTTPS setup with Traefik
+
+Please choose to use NGINX first since our support does not know Traefik, but here is an example from contributors.
+https://gist.github.com/hadim/2225f0869ada523dec8148510ca438ca
+
 # Migrate license to another machine
 The license can only be used on one machine, but you can migrate it to another machine if current machine gets down, https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#invoices-license-retrieval-and-migration
 
