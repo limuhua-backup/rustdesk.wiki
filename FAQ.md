@@ -664,6 +664,8 @@ Please create a token (check above link for devices) with `Read and write` of `u
 
 - Devices: https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/devices.py
 
+Here is a PowerShell version written by our client. https://github.com/rustdesk/rustdesk-server-pro/discussions/854
+
 Example: https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-9083837
 - Users:  https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/users.py.
 ```
