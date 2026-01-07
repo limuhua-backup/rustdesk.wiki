@@ -704,7 +704,15 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncommen
 
 https://github.com/rustdesk/rustdesk/discussions/1330
 
+or
+
+https://www.reddit.com/r/AnyDesk/comments/14m054k/comment/m0h4y8y/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+
 # Android "Start on boot" and limitations
+
+Per our investigation, we cannot enable this without doing it manually. See: https://github.com/rustdesk/rustdesk-server-pro/discussions/654#discussioncomment-14636036 or you have to start the service with MDM.
+
+More related discussions:
 
 https://github.com/rustdesk/rustdesk/issues/3533#issuecomment-1490065448
 https://github.com/rustdesk/rustdesk/pull/3425#issuecomment-1606196384
