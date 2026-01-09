@@ -587,6 +587,10 @@ Source: https://github.com/flutter/flutter/issues/94914#issuecomment-992898782
 
 https://github.com/rustdesk/rustdesk/discussions/13769
 
+# Custom Client for iOS
+
+https://github.com/rustdesk/rustdesk/discussions/9095#discussioncomment-11023197
+
 # Failed to log in with custom client build or public release with wrong API settings.
 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/aeca9ef3-d38e-4925-9234-c15cff29589b)
