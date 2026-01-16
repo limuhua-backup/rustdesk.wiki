@@ -1745,4 +1745,8 @@ The reason is: the user also installed the rustdesk client on the server (and tu
 
 https://github.com/rustdesk/rustdesk-server-pro/issues/834
 
+# Connect to the other self-hosting servers.
+
+https://github.com/rustdesk/rustdesk/discussions/1258
+
 
