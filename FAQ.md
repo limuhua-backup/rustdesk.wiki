@@ -1749,4 +1749,8 @@ https://github.com/rustdesk/rustdesk-server-pro/issues/834
 
 https://github.com/rustdesk/rustdesk/discussions/1258
 
+# Possibilities to limit access to webconsole by IP/subnet
+
+https://github.com/rustdesk/rustdesk-server-pro/issues/833
+
 
