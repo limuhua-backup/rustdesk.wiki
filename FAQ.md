@@ -1261,6 +1261,12 @@ https://github.com/rustdesk/rustdesk/discussions/8981#discussioncomment-10277642
 
 # Unknown custom clients downloads and executions
 
+Its AV doing cloud heuristics https://www.reddit.com/r/atera/comments/ckay22/random_computers_showing_up_in_device_list/
+
+Happens with almost every remote system
+
+https://github.com/rustdesk/rustdesk-server-pro/discussions/307#discussioncomment-12525863
+
 https://github.com/rustdesk/rustdesk-server-pro/issues/312
 
 # The new icon for my custom client does not take effect on Windows after I change it.
