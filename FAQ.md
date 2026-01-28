@@ -828,8 +828,11 @@ User 3:
 
 - Case 3:
 
-If you run container (Docker etc), there might be DNS problem with container, https://github.com/rustdesk/rustdesk-server-pro/issues/136.
-https://www.reddit.com/r/docker/comments/1b0q9vd/set_dns_for_docker_container/
+If you run container (Docker etc), there might be DNS problem with container.
+
+You can try set dns server manually, https://github.com/rustdesk/rustdesk-server-pro/issues/136#issuecomment-1778846563.
+
+Here is a related reddit topic: https://www.reddit.com/r/docker/comments/1b0q9vd/set_dns_for_docker_container/
 
 - Case 4-1:
 Some users encountered TLS issue on server (especially on Windows server, I would suggest you switch to Linux server), you need to [update CA root certificates](https://www.google.com/search?q=how+to+update+update+CA+root+certificates+on+server&oq=how+to+update+update++CA+root+certificates+on+server&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIKCAIQABiiBBiJBTIKCAMQABiiBBiJBTIKCAQQABiiBBiJBdIBCDg3MzRqMGo5qAIAsAIA&sourceid=chrome&ie=UTF-8) on your server.
