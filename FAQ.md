@@ -834,6 +834,8 @@ You can try set dns server manually, https://github.com/rustdesk/rustdesk-server
 
 Here is a related reddit topic: https://www.reddit.com/r/docker/comments/1b0q9vd/set_dns_for_docker_container/
 
+> Many clients fixed this issue by restarting the server.
+
 - Case 4-1:
 Some users encountered TLS issue on server (especially on Windows server, I would suggest you switch to Linux server), you need to [update CA root certificates](https://www.google.com/search?q=how+to+update+update+CA+root+certificates+on+server&oq=how+to+update+update++CA+root+certificates+on+server&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIKCAIQABiiBBiJBTIKCAMQABiiBBiJBTIKCAQQABiiBBiJBdIBCDg3MzRqMGo5qAIAsAIA&sourceid=chrome&ie=UTF-8) on your server.
 
