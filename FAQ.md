@@ -1809,5 +1809,9 @@ https://github.com/rustdesk/rustdesk/discussions/1258
 
 https://github.com/rustdesk/rustdesk-server-pro/issues/833
 
+# Multiple RustDesk IDs on the Same Device
+
+https://github.com/rustdesk/rustdesk/discussions/14200
+
 
 
