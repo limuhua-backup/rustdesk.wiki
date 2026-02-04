@@ -1826,9 +1826,6 @@ https://github.com/rustdesk/rustdesk/discussions/14200
 
 # OIDC Map groups
 
-<img width="2160" height="1187" alt="image" src="https://github.com/user-attachments/assets/0eadfe30-4884-4e6e-9057-434dc78cb275" />
-
-
 OIDC Map Groups Behavior:
 
 When a user first logs in:
@@ -1853,6 +1850,8 @@ Configurations:
         ]
     }
 ```
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/d0b0d66b-cae2-4e35-8cae-444a66347d6e" />
+
 
   - Keycloak Clients -> (your client) -> Client scopes -> (clientid)-dedicated -> Mappers -> Add mappers -> By configuration -> Group Membership  
               "Token Claim Name": "groups"
