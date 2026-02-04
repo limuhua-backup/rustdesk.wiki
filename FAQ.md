@@ -1850,7 +1850,7 @@ Configurations:
         ]
     }
 ```
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/d0b0d66b-cae2-4e35-8cae-444a66347d6e" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/d0b0d66b-cae2-4e35-8cae-444a66347d6e" />
 
 
   - Keycloak Clients -> (your client) -> Client scopes -> (clientid)-dedicated -> Mappers -> Add mappers -> By configuration -> Group Membership  
