@@ -1824,7 +1824,7 @@ e.g.
 
 https://github.com/rustdesk/rustdesk/discussions/14200
 
-# OIDC Map groups
+# OIDC Map groups (Pro)
 
 OIDC Map Groups Behavior:
 
@@ -1850,7 +1850,7 @@ Configurations:
         ]
     }
 ```
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/d0b0d66b-cae2-4e35-8cae-444a66347d6e" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/d0b0d66b-cae2-4e35-8cae-444a66347d6e" />
 
 
   - Keycloak Clients -> (your client) -> Client scopes -> (clientid)-dedicated -> Mappers -> Add mappers -> By configuration -> Group Membership  
