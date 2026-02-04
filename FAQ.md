@@ -1824,5 +1824,38 @@ e.g.
 
 https://github.com/rustdesk/rustdesk/discussions/14200
 
+# OIDC Map groups
+
+<img width="2160" height="1187" alt="image" src="https://github.com/user-attachments/assets/0eadfe30-4884-4e6e-9057-434dc78cb275" />
 
 
+OIDC Map Groups Behavior:
+
+When a user first logs in:
+  - Create any groups returned by OIDC that don't already exist.
+  - Assign the user to only one group (specifically, the last one in the OIDC response).
+
+Configurations:
+  - Okta https://developer.okta.com/docs/guides/customize-tokens-groups-claim/main/#add-a-groups-claim-for-the-org-authorization-server
+  - Azure https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims?tabs=manifest#configuring-group-optional-claims  
+    Returning group names (instead of IDs) requires setting these fields:
+           ```json
+              "groupMembershipClaims": "ApplicationGroup",
+              "optionalClaims": {
+                  "idToken": [
+                      {
+                          "name": "groups",
+                          "additionalProperties": [
+                              "sam_account_name",
+                              "cloud_displayname"
+                          ]
+                      }
+                  ]
+              }
+            ```
+
+  - Keycloak Clients -> (your client) -> Client scopes -> (clientid)-dedicated -> Mappers -> Add mappers -> By configuration -> Group Membership  
+              "Token Claim Name": "groups"
+  - Gitlab.
+    - The Private groups may also be returned in the "groups" claim.
+    - Active and inactive groups are all returned.
