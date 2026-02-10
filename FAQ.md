@@ -781,9 +781,6 @@ https://github.com/rustdesk/rustdesk/discussions/7762
 
 https://github.com/rustdesk/rustdesk/issues/2756#issuecomment-2294775234
 
-# The main interface cannot be displayed when using multiple monitors
-
-https://github.com/rustdesk/rustdesk/issues/6223#issuecomment-1787984126
 # Proxy for `Pro` server
 
 Add proxy support for license verification (also apply to [custom client generator and oidc](https://github.com/rustdesk/rustdesk-server-pro/discussions/301)) in case you can not access internet directly
