@@ -331,8 +331,7 @@ https://github.com/user-attachments/assets/ed875a35-8a91-4932-915c-d94556dd6c34
 
 https://github.com/user-attachments/assets/7648e8a7-3775-4d92-8cce-8ca69156c81f
 
-
-# Access devices on another self-hosted or public server.
+# Access devices on another self-hosted or public server (multiple self-hosted servers)
 https://github.com/rustdesk/rustdesk/issues/6198#issuecomment-1794694273
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/9f61f06d-5b28-4787-b783-b7f1eb5d6430)
 
