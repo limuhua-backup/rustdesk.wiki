@@ -694,13 +694,14 @@ https://github.com/rustdesk/rustdesk/discussions/2889#discussioncomment-6514549
 
 # API of RustDesk server Pro
 
-Please create a token (check above link for devices) with `Read and write` of `user/device/audit/ab` `Permission` first.
+Please [create a token](https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-9083837) with `Read and write` of `user/device/audit/ab` `Permission` first.
 
 - Devices: https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/devices.py
 
+Example of disable/delete offline devices: https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-9083837
+
 Here is a PowerShell version written by our client. https://github.com/rustdesk/rustdesk-server-pro/discussions/854
 
-Example: https://github.com/rustdesk/rustdesk-server-pro/discussions/182#discussioncomment-9083837
 - Users:  https://raw.githubusercontent.com/rustdesk/rustdesk/master/res/users.py.
 ```
 # Noted: here, all name containing `test` will be returned
