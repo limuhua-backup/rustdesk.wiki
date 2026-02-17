@@ -637,6 +637,55 @@ Here is a good example, https://github.com/rustdesk/rustdesk/discussions/8999
 
 If you set `21114` as the `https` port, please check https://github.com/rustdesk/rustdesk/discussions/10922#discussioncomment-12336832
 
+# An issue with custom logos
+
+User: Under Customer Clients, even clients created before mid-January the logos are no longer displayed.
+
+<img width="738" height="249" alt="image" src="https://github.com/user-attachments/assets/b640d992-b71f-43a7-bfa9-79add560a012" />
+
+RustDesk:  Check Network response in Chrome DevTools
+
+Because even previously created custom clients no longer display their icon/logo, we need to verify whether the data is still returned by the backend.
+
+Please do the following:
+
+- Open the Web Console in Google Chrome
+- Press F12 to open Developer Tools
+- Go to the Network tab
+- Then open one of the affected Custom Clients
+- Click the corresponding request in the Network list
+- Check the Response tab
+
+User: I got this.
+
+<img width="1429" height="1192" alt="image" src="https://github.com/user-attachments/assets/6ce8983f-4ec0-4e14-ad39-5ebb2ac128b3" />
+
+RustDesk: In the developer tools console, the error logs indicate that the Content Security Policy (CSP) is blocking the loading of Base64 images. We can also see in the Network panel that the Base64 images fail to load. Could you please confirm if there have been any recent changes to the site's Content-Security-Policy settings?
+
+
+Also, could you clarify what proxy software is being used—is it Nginx? If possible, could we take a look at the RustDesk website’s Nginx configuration?
+
+User: we found the rule that blocked the images in Nginx.
+
+
+The following rule blocked the Images:
+
+add_header Content-Security-Policy "img-src 'self';connect-src 'self'; frame-ancestors 'self'; block-all-mixed-content; upgrade-insecure-requests;" always;
+
+ 
+
+We have added some new rules in January, to improve the security of our hosted websites.
+
+This rule was one of them.
+
+ 
+
+Your reference to Nginx brought it to our attention.
+
+We weren't aware that the changes had an impact on rustdesk, as everything else was running normally.
+
+
+
 # Connection Log or device name on devices page of web console is empty
 Actually it is the same problem as above, [set correct `API` (the same as web console address)](https://github.com/rustdesk/rustdesk/wiki/FAQ#failed-to-log-in-with-custom-client-build-or-public-release-with-wrong-api-settings), you have wrong API settings. 
 
