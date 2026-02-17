@@ -658,7 +658,7 @@ Please do the following:
 
 User: I got this.
 
-<img width="1429" height="1192" alt="3f0492a9-3a8b-454b-9446-2082cede4ed2" src="https://github.com/user-attachments/assets/33b880df-6c85-4f34-bccf-b39b9904fcdd" />
+<img width="1429" height="1192" alt="5b5da128-b030-4d39-a9c6-80296a33bcb6" src="https://github.com/user-attachments/assets/cf5aa195-756b-4180-a7e1-a3a331b07580" />
 
 RustDesk: In the developer tools console, the error logs indicate that the Content Security Policy (CSP) is blocking the loading of Base64 images. We can also see in the Network panel that the Base64 images fail to load. Could you please confirm if there have been any recent changes to the site's Content-Security-Policy settings?
 
