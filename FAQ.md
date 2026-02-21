@@ -549,8 +549,7 @@ NAT Reflection Mode: https://www.reddit.com/r/PFSENSE/comments/fp9h1f/can_someon
 
 # How to insert CTRL-ALT-DEL
 
-<img width="432" height="336" alt="881b5759-08c6-4d40-bff1-fc4076bf0a17" src="https://github.com/user-attachments/assets/fd9e654d-bf02-4329-b5ed-58d4a565f3e6" />
-
+<img width="432" height="336" alt="49853fdf-571a-4a5e-ac63-899a7a77c78c" src="https://github.com/user-attachments/assets/36f44ca3-c6b3-4bd1-ac06-8edd9b25d0ce" />
 
 # CTRL-ALT-DEL does not work
 
