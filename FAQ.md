@@ -547,6 +547,11 @@ NAT Reflection Mode: https://www.reddit.com/r/PFSENSE/comments/fp9h1f/can_someon
 
 > Also make sure your relay server has correct key, https://github.com/rustdesk/rustdesk/issues/7358
 
+# How to insert CTRL-ALT-DEL
+
+<img width="432" height="336" alt="881b5759-08c6-4d40-bff1-fc4076bf0a17" src="https://github.com/user-attachments/assets/fd9e654d-bf02-4329-b5ed-58d4a565f3e6" />
+
+
 # CTRL-ALT-DEL does not work
 
 - Make sure you install RustDesk on Windows, a system service is required for this so you have to install
