@@ -57,6 +57,13 @@ https://github.com/rustdesk/rustdesk/discussions/570
 
 https://github.com/rustdesk/rustdesk/issues/509 
 
+# Bulk delete on web console
+
+Please select devices you won't delete by query, disable them first, then choose disabled and offline devices, you can see bulk delete then. You can only see this bulk delete button when your selected devices are all disabled and offline.
+
+<img width="1438" height="574" alt="d3365620-a69d-457a-a3dd-4981b07211e0" src="https://github.com/user-attachments/assets/c4425aa6-7185-4ad7-ba83-97878837c97f" />
+
+
 # Hardware requirement for RustDesk server.
 The hardware requirements are very low, the minimum configuration of the cloud server is enough, and the CPU and memory requirements are the minimum. Regarding the network size, if the TCP hole punching direct connection fails, the relay traffic will be consumed. The traffic of a relay connection is between 30k-3M/s (1920x1080 screen), depending on the resolution settings and screen update. If it is only for office work demand, the traffic is around 100K/s. 
 
