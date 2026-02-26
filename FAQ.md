@@ -63,6 +63,10 @@ Please select devices you won't delete by query, disable them first, then choose
 
 <img width="1438" height="574" alt="db8a1392-617a-48b3-9c27-2fefe8eb92bd" src="https://github.com/user-attachments/assets/3e09793b-74c4-45ff-b8ba-e2565631e94e" />
 
+# I do not want users see unassigned devices
+
+Please go to “Settings" -> "Others" on web console, turn on "Only admin can access unassigned devices"
+
 
 # Hardware requirement for RustDesk server.
 The hardware requirements are very low, the minimum configuration of the cloud server is enough, and the CPU and memory requirements are the minimum. Regarding the network size, if the TCP hole punching direct connection fails, the relay traffic will be consumed. The traffic of a relay connection is between 30k-3M/s (1920x1080 screen), depending on the resolution settings and screen update. If it is only for office work demand, the traffic is around 100K/s. 
