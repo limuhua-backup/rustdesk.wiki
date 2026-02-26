@@ -835,7 +835,7 @@ https://github.com/rustdesk/rustdesk/discussions/8593
 
 # Deploy on macOS (permission configuration)
 
-https://github.com/rustdesk/rustdesk/discussions/7762
+https://github.com/rustdesk/rustdesk/wiki/macOS-Auto%E2%80%90Start-Service-Setup-(for-Remote---MDM-Deployment)
 
 # `Unlock security settings` not work on some Linux
 
