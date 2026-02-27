@@ -59,7 +59,7 @@ https://github.com/rustdesk/rustdesk/issues/509
 
 # Bulk delete on web console
 
-Please select devices you won't delete by query, disable them first, then choose disabled and offline devices, you can see bulk delete then. You can only see this bulk delete button when your selected devices are all disabled and offline.
+Please select devices you want to delete by query, disable them first, then choose disabled and offline devices, you can see bulk delete then. You can only see this bulk delete button when your selected devices are all disabled and offline.
 
 <img width="1438" height="574" alt="db8a1392-617a-48b3-9c27-2fefe8eb92bd" src="https://github.com/user-attachments/assets/3e09793b-74c4-45ff-b8ba-e2565631e94e" />
 
