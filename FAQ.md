@@ -1231,6 +1231,10 @@ Please choose to use NGINX first since our support does not know Traefik, but he
 
 https://gist.github.com/alpsware/dba8debc1ac1099e0054ea03c70418bb
 
+# Can I use my own SSL certificate?
+
+Yes, https://github.com/rustdesk/rustdesk-server-pro/discussions/911#discussioncomment-15941376
+
 # Migrate license to another machine
 The license can only be used on one machine, but you can migrate it to another machine if current machine gets down, https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/license/#invoices-license-retrieval-and-migration
 
