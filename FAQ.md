@@ -61,7 +61,7 @@ https://github.com/rustdesk/rustdesk/issues/509
 
 Please select devices you want to delete by query, disable them first, then choose disabled and offline devices, you can see bulk delete then. You can only see this bulk delete button when your selected devices are all disabled and offline.
 
-<img width="2272" height="554" alt="1b318f02-aaf0-4be7-9053-7a0191c98716" src="https://github.com/user-attachments/assets/d63382fd-9989-4251-a978-058417ac3262" />
+<img alt="1b318f02-aaf0-4be7-9053-7a0191c98716" src="https://github.com/user-attachments/assets/d63382fd-9989-4251-a978-058417ac3262" />
 
 # I do not want users see unassigned devices
 
