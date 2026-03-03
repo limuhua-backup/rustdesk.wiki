@@ -270,6 +270,9 @@ https://github.com/rustdesk/rustdesk/wiki/Headless-Linux-Support
 https://github.com/rustdesk/rustdesk/pull/7811#issuecomment-2072965054
 
 # Can not open issue on Mac/OSX
+
+Please go to macOS "Settings" → "Privacy & Security" → "Security" and allow the app to run first.
+
 https://github.com/rustdesk/rustdesk/discussions/5631#discussioncomment-6943538
 
 # Mac input/record permission
