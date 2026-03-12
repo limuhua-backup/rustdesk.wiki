@@ -1929,3 +1929,7 @@ Configurations:
   - Gitlab.
     - The Private groups may also be returned in the "groups" claim.
     - Active and inactive groups are all returned.
+
+# unexpected EOF during handshake
+
+The TLS connection was blocked by the local firewall.
