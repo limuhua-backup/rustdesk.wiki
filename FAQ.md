@@ -145,6 +145,8 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 
 > Our free public server does not persist access log yet.
 
+> For custom clients, replace `RustDesk` in the path below with your custom client application name.
+
 - Mac: 
   - Not install: `~/Library/Logs/RustDesk/RustDesk_rCURRENT.log`
   - Installed:
