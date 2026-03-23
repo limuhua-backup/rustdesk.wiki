@@ -1285,7 +1285,7 @@ https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#p
 https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/console/#assign-device-usersgroupsstrategiesdevicegroup-to-devices
 
 
-# How can we set up a client with a fixed password for unattended remote access?
+# How can we set up a client with a fixed password for unattended access?
 
 - Method 1
 
