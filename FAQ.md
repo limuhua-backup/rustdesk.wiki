@@ -1315,7 +1315,7 @@ Or use preset password (also for controlling, not for being controlled) in addre
 
 ![image](https://github.com/user-attachments/assets/04c64a70-4fd0-4cd8-8454-a7e31bb46b72)
 
-Or use an address book level preset password.
+Or use the address book level preset password.
 
 ![image](https://github.com/user-attachments/assets/962deec5-e919-4a00-9a82-e463874d96e0)
 
