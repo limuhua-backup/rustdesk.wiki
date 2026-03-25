@@ -1950,7 +1950,7 @@ Configurations:
 
 The TLS connection was blocked by the local firewall.
 
-# why you don’t offer a free trial? 
+# why you don’t offer a free trial for self-host Pro? 
 
 > User: Hi, can you say why you don’t offer a free trial?  We’ve worked with a few similar tools like GoTo’s resolve and AnyDesk, both gave us a month’s free trial.
 >
