@@ -707,7 +707,7 @@ Your reference to Nginx brought it to our attention.
 
 We weren't aware that the changes had an impact on rustdesk, as everything else was running normally.
 
-# Connectivity Issues with Portal and Client
+# Connectivity Issues with Console and Client
 
 <img width="483" height="112" alt="53690566-c324-417b-9c3c-f2d44990acea" src="https://github.com/user-attachments/assets/80a09785-d18b-4e07-9814-38b8ba590321" />
 
