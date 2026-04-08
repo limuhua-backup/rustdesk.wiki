@@ -392,7 +392,7 @@ Ensure your relay server (`hbbr` which uses TCP `21117` port) is running on the 
 
 ![image](https://github.com/user-attachments/assets/90c51c37-8ec4-4bcf-96e3-e8d21b60c878)
 
-- Case 1
+- [Case 1](https://github.com/rustdesk/rustdesk-server-pro/issues/939)
 
 > User: All other devices can connect and work normally, except for one specific device. However, this device does show as online.
 >
@@ -401,10 +401,6 @@ Ensure your relay server (`hbbr` which uses TCP `21117` port) is running on the 
 > User: Both telnet worked, but I tried to connect from the problematic device to other devices and encountered error: ***invalid public key***
 >
 > RustDesk: That's the problem. Please set correct public key on the controlled client. https://github.com/rustdesk/rustdesk/wiki/FAQ#key-mismatch
->
-> https://github.com/rustdesk/rustdesk-server-pro/issues/939
-
-
 
 - Case 2
 > User: We are currently experiencing major problems connecting to a large number of clients. Some connections work without problems, but for most, the connection window "Connecting" appears, the circle spins, and then nothing else happens.
