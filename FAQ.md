@@ -1466,7 +1466,7 @@ The [proxy](https://github.com/rustdesk/rustdesk/wiki/FAQ#proxy-for-pro-server) 
 #!/usr/bin/env bash
 set -e
 
-PROXY_HOST="proxy.firma.local"
+PROXY_HOST="proxy.xxx.local"
 PROXY_PORT="8080"
 
 sudo mkdir -p /etc/systemd/system/rustdesk-hbbs.service.d
