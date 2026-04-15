@@ -6,6 +6,7 @@ To help prevent scamming and potential [botnet attacks](https://github.com/rustd
 > If botnet abuse continues, controlled devices may also be required to log in. In that case, both the controller and the controlled device must be logged in under the same user account.
 >
 > > Or we can find a better solution for the controlled side without requiring explicit login.
+>
 > > e.g.
 > > - command line, --assign [code]
 > > - invitation link for one time support
