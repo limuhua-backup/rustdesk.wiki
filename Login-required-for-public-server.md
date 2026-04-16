@@ -1,5 +1,7 @@
 Due to ongoing scamming and botnet abuse, this public server currently requires users to log in before connecting.
 
+> Logging in is `free` and uses   your existing Google / GitHub / etc. account — no separate RustDesk account needed; one is created automatically on first login.
+
 > [!Caution]
 > At present, only controllers are required to log in (it is **free**).
 >
