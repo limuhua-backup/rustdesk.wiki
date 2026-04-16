@@ -1,4 +1,4 @@
-To help prevent scamming and potential [botnet attacks](https://github.com/rustdesk/rustdesk/discussions/14167), this public server currently requires users to log in before connecting.
+Due to ongoing scamming and botnet abuse, this public server currently requires users to log in before connecting.
 
 > [!Caution]
 > At present, only controllers are required to log in (it is **free**).
