@@ -1117,6 +1117,10 @@ All devices connected to the server (aka you want to connect) are counted. The s
 
 You can create outgoing only custom client, it will not be counted.
 
+> User: I’d like clarification on the client and connection limits. One plan mentions “10 clients,” but also states that it supports “up to 100 connections.” Could you explain how these limits work in practice? For example, does the “10 clients” limit mean I can only install or register the software on 10 devices total, even though up to 100 simultaneous or total connections are allowed?
+>
+> RustDesk: Your understanding is incorrect. You can manage up to 100 devices. We do not limit concurrent connections. While the plan includes only 10 user accounts, those accounts can be shared among many users. For example, 1,000 users could share the 10 accounts and connect to the 100 devices simultaneously.
+
 
 ## Login users
 Login users, the number of accounts from your team can log into the web console and the RustDesk client. The team administrator can assign different ACLs to each user. These users are displayed on the `Users` page of the `web console`. [`Access control`](https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/permissions/) and shared address books are designed on individual users and user groups. One user can log in to multiple devices.
