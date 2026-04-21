@@ -421,7 +421,7 @@ Ensure your relay server (`hbbr` which uses TCP `21117` port) is running on the 
 > 
 > RustDesk: We can now confirm that the connection is being successfully established each time. However, the PeerInfo is not being received via the relay, which indicates that the firewall is likely blocking or interfering with the communication between the client and the relay server.
 > 
->RustDesk: Please try allowing traffic to and from rustdesk-p.mrwn.site:60253 in your firewall.
+>RustDesk: Please try allowing traffic to and from the relay server and port in your firewall.
 >
 >User: It's working! 
 
