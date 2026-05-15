@@ -537,7 +537,7 @@ The controlled side works fine with UDP `21116` port, but it can not connect to 
 
 # Failed to secure tcp:Handshake failed: invalid public key from rendezvous server: Please try later 
 
-Please check `Setting` -> `Network` -> `Id/relay server` on rustdesk client, and the the screenshot of `Settigns` -> `Key` on the web console. Need to confirm they have the same key (public key). 
+Please check `Setting` -> `Network` -> `Id/relay server` on rustdesk client, and the the screenshot of `Settings` -> `Key` on the web console. Need to confirm they have the same key (public key). 
 
 # Failed to secure tcp: deadline has elapsed: Please try later
 
