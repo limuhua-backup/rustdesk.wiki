@@ -2091,7 +2091,7 @@ https://rustdesk.com/docs/en/client/windows/msi/#installprinter
 
 When installing with the `--silent-install` argument, the RustDesk Printer is also installed.
 
-#### EXE since 1.4.8 (nightly)
+### EXE since 1.4.8 (nightly)
 
 The option was added in https://github.com/rustdesk/rustdesk/pull/15191.
 
