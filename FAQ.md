@@ -2069,13 +2069,15 @@ docker compose up -d && docker compose logs -f
 
 # Install RustDesk Printer During Setup
 
-RustDesk Printer was installed by default in versions before 1.4.7. Starting with version 1.4.8 and in nightly builds, it is no longer installed by default.
+RustDesk Printer was installed by default in versions before 1.4.7.
+
+Starting with version 1.4.8 and in nightly builds, it is no longer installed by default.
 
 You can choose whether to install the RustDesk Printer driver during setup.
 
 ## UI
 
-The printer option is unchecked by default. Users can check it manually when installing.
+The printer option is unchecked by default (since 1.4.8). Users can check it manually when installing.
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/6349f986-25b7-49a5-b1d4-cc7e56de122f" />
 
