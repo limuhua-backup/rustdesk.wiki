@@ -1458,7 +1458,7 @@ https://github.com/rustdesk/rustdesk-server-pro/discussions/307#discussioncommen
 
 https://github.com/rustdesk/rustdesk-server-pro/issues/312
 
-If you want to disable default automatical registration, please turn on `Settings` -> `Others` -> `Require deployment for new devices`. 
+If you want to [disable default automatical registration](https://rustdesk.com/docs/en/self-host/client-deployment/#explicit-deployment-for-new-devices), please turn on `Settings` -> `Others` -> `Require deployment for new devices`. 
 
 If you want authentication before allowing a device to register, please turn on `Settings` -> `Others` -> `Disable new devices` on web console.
 
