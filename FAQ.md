@@ -1597,7 +1597,7 @@ Solution: Please change scope from one to sub.
 > I’ve now updated the configuration to use sAMAccountName as the `Username Attribute`, and everything is working as expected.
 
 # Is web client integrated into RusetDesk server pro?
-Yes, it is integrated, but it requires the $39.90/month plan or higher. 
+Yes, it is integrated, but it requires the $47.88/month plan or higher. 
 
 > You can upgrade to any plan that satisfies: (number of users × 10) + number of devices ≥ 400, Examples include 10 users / 300 devices, 30 users / 100 devices, or 20 users / 200 devices. 
 
