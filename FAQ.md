@@ -2014,7 +2014,7 @@ When a user first logs in:
 
 Configurations:
   - Okta https://developer.okta.com/docs/guides/customize-tokens-groups-claim/main/#add-a-groups-claim-for-the-org-authorization-server
-  - Azure https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims?tabs=manifest#configuring-group-optional-claims  
+  - Azure (Entra ID) https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims?tabs=manifest#configuring-group-optional-claims  
     Returning group names (instead of IDs) requires setting these fields:
 ```json
     "groupMembershipClaims": "ApplicationGroup",
@@ -2030,6 +2030,7 @@ Configurations:
         ]
     }
 ```
+
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/d0b0d66b-cae2-4e35-8cae-444a66347d6e" />
 
 
