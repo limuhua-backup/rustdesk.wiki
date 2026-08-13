@@ -264,7 +264,7 @@ or
 
 # Headless Linux Support -- Dropped as of version 1.2.4
 
-https://github.com/rustdesk/rustdesk/wiki/Headless-Linux-Support
+https://github.com/rustdesk/rustdesk/wiki/Headless-Linux-Support-%E2%80%94-Dropped-as-of-version-1.2.4
 
 
 # Run in docker
