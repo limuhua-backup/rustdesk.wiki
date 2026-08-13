@@ -262,7 +262,7 @@ or
 ![image](https://github.com/user-attachments/assets/7f3c737e-aeca-4b7e-94da-dba2e2698b75)
 
 
-# Headless Linux Support
+# Headless Linux Support -- Dropped as of version 1.2.4
 
 https://github.com/rustdesk/rustdesk/wiki/Headless-Linux-Support
 
