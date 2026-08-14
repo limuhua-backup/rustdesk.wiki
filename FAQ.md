@@ -2132,3 +2132,12 @@ We don't offer a separate uninstaller for the printer. To remove it:
   1. Win11. Go to Settings → Bluetooth & devices → Printers & scanners. Find RustDesk Printer, click it, then select Remove.
   2. Alternatively, uninstall the main RustDesk application.
 
+## Show my cursor
+
+This would be important so the remote party can point things out during a session. 
+
+<img width="622" height="800" alt="b7586939-9513-40b8-8609-a6fb1d666725" src="https://github.com/user-attachments/assets/bb07d01c-7b0a-4e0a-a447-3be915315d13" />
+
+
+
+
