@@ -159,7 +159,7 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
 - Windows: 
   - Portable: `%AppData%\RustDesk\log\RustDesk_rCURRENT.log`
   - Installed: 
-    - Controlled side: `C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\log\server\`
+    - Controlled side: `C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\log\server\` or `C:\Windows\SysWOW64\config\systemprofile\AppData\Roaming\RustDesk\log\server`
     - Control side: `%AppData%\RustDesk\log\RustDesk_rCURRENT.log`
 - Android (Available in V1.2.4)
 
