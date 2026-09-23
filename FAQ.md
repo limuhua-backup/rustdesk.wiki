@@ -2187,3 +2187,23 @@ grep -i "open files" /proc/$HBBS_PID/limits
 
 Replace hbbs with the actual container name if necessary.
 
+## High Availability / Primary-Standby Server
+
+RustDesk Server Pro can use a **primary/standby setup** for failover.
+
+**Preparation:**
+
+1. Configure the **ID, Relay, and API Server** in clients using domain names instead of IP addresses.
+2. Regularly back up the server data:
+   https://github.com/rustdesk/rustdesk/wiki/FAQ#pracise-of-backup-server
+
+**When switching to the standby server:**
+
+1. Restore the latest backup to the standby server.
+2. Migrate the license:
+   https://github.com/rustdesk/rustdesk/wiki/FAQ#migrate-license-to-another-machine
+3. Update the DNS records to point the server domains to the standby server IP.
+
+After the DNS update, clients will connect to the standby server without reconfiguration.
+
+
