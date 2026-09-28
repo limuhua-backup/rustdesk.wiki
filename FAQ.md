@@ -2207,3 +2207,66 @@ RustDesk Server Pro can use a **primary/standby setup** for failover.
 After the DNS update, clients will connect to the standby server without reconfiguration.
 
 
+## How to update RustDesk clients?
+
+Whether you need to update RustDesk depends on your requirements. If the current version meets your needs, an immediate update is not required.
+
+### Supported update methods
+
+| Platform | Client | Update method |
+| --- | --- | --- |
+| Windows | Standard client (Flutter EXE/MSI) | Automatic update / **Update button** |
+| Windows | Custom client (Flutter EXE/MSI) | Automatic update |
+| Windows | Standard client (Sciter) | Automatic update |
+| Windows | Custom client (Sciter) | Automatic update |
+| macOS | Standard client | Automatic update / **Update button** / `--update` |
+| macOS | Custom client | `--update` |
+| Linux / Android | Standard / Custom client | Download and install manually |
+
+### Automatic update
+
+Automatic update can be enabled in:
+
+`Settings` → `General` → `Auto Update`
+
+For custom clients, it can also be preset with:
+
+```text
+allow-auto-update=Y
+```
+
+See:
+
+https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#allow-auto-update
+
+For custom clients, automatic update updates the RustDesk core while keeping the custom client configuration.
+
+### Update button
+
+On supported Windows and macOS standard clients, click the **Update** button when a new version is available.
+
+### `--update`
+
+On macOS, `--update` can be used to update both standard and custom clients.
+
+### Manual installation
+
+Linux and Android need to be updated by downloading and installing the new version manually.
+
+### Update with deployment tools
+
+You can also use deployment tools such as **Microsoft Intune, GPO, MDM, or RMM** to distribute new versions.
+
+If you need to change the custom client configuration, generate a new custom client and deploy the new package again.
+
+If the **App Name** remains the same, the new version normally upgrades the existing installation instead of creating a second installation.
+
+### Release notifications
+
+RustDesk releases:
+
+https://github.com/rustdesk/rustdesk/releases
+
+Custom client release announcements:
+
+https://github.com/rustdesk/rustdesk-server-pro/discussions
