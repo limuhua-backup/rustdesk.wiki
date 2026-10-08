@@ -2215,10 +2215,10 @@ Whether you need to update RustDesk depends on your requirements. If the current
 
 | Platform | Client | Update method |
 | --- | --- | --- |
-| Windows | Standard client (Flutter EXE/MSI) | Automatic update / **Update button** |
-| Windows | Custom client (Flutter EXE/MSI) | Automatic update |
-| Windows | Standard client (Sciter) | Automatic update |
-| Windows | Custom client (Sciter) | Automatic update |
+| Windows | Standard client (Flutter EXE/MSI) | Automatic update / **Update button** / [command line](https://github.com/rustdesk/rustdesk/wiki/FAQ#installupgrade-from-command-line-on-windows) |
+| Windows | Custom client (Flutter EXE/MSI) | Automatic update / [command line](https://github.com/rustdesk/rustdesk/wiki/FAQ#installupgrade-from-command-line-on-windows) |
+| Windows | Standard client (Sciter) | Automatic update / [command line](https://github.com/rustdesk/rustdesk/wiki/FAQ#installupgrade-from-command-line-on-windows) |
+| Windows | Custom client (Sciter) | Automatic update / [command line](https://github.com/rustdesk/rustdesk/wiki/FAQ#installupgrade-from-command-line-on-windows) |
 | macOS | Standard client | Automatic update / **Update button** / `--update` |
 | macOS | Custom client | `--update` |
 | Linux / Android | Standard / Custom client | Download and install manually |
