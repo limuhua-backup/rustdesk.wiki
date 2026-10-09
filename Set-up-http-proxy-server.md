@@ -49,6 +49,7 @@ By default, Tinyproxy listens on port `8888`. You can find the line `port 8888` 
 By default, Tinyproxy connect to `443` and `563` (for `SSL`). Please also add the ports that RustDesk needs.
 
 ```
+ConnectPort 80
 ConnectPort 443
 ConnectPort 563
 ConnectPort 21114
