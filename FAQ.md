@@ -161,9 +161,11 @@ https://github.com/rustdesk/rustdesk/wiki/How-does-RustDesk-work%3F
   - Installed: 
     - Controlled side: `C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\log\server\` or `C:\Windows\SysWOW64\config\systemprofile\AppData\Roaming\RustDesk\log\server`
     - Control side: `%AppData%\RustDesk\log\RustDesk_rCURRENT.log`
-- Android (Available in V1.2.4)
+- Android
+  - v1.2.4 – v1.4.9: Follow the instructions in the screenshot below to access the logs.
 
 ![image](https://github.com/rustdesk/rustdesk/assets/71636191/ce224ff8-16cf-4d7e-9277-c106c08a927a)
+  - v1.5.0 : See [this guide](https://github.com/rustdesk/rustdesk/issues/16581#issuecomment-6218794413) for instructions on accessing logs.
 
 # log file rotation
 
