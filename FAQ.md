@@ -1119,7 +1119,7 @@ Then you need to re-enable these devices from the devices page on web console ma
 # URI / UNI link
 https://github.com/rustdesk/rustdesk/issues/616#issuecomment-1837468064
 
-# RustDesk command-line
+# Command-line
 
 For the desktop client on Windows, macOS, and Linux. Use `rustdesk <command>` with one primary command per invocation. Availability depends on the client version, platform, and custom-client policy.
 
@@ -1161,7 +1161,6 @@ URI / Uni Link: [FAQ](https://github.com/rustdesk/rustdesk/wiki/FAQ#uri--uni-lin
 | `--config <string>` | Yes | See [server configuration](https://rustdesk.com/docs/en/self-host/client-configuration/#6-use-command-line---config). |
 | `--option <name>` | Yes | Print a setting's value. |
 | `--option <name> <value>` | Yes | Set a setting; an empty value clears the saved override. |
-| `--import-config <path>` | No explicit check | Import the main TOML file and its companion, subject to timestamp checks. |
 | `--get-id` | No | Print the local RustDesk ID. |
 | `--set-id <id>` | Yes | Change the local ID, subject to server validation. |
 | `--password <password>` | Yes | Set the local permanent password when used without a connection command. |
@@ -1170,8 +1169,6 @@ URI / Uni Link: [FAQ](https://github.com/rustdesk/rustdesk/wiki/FAQ#uri--uni-lin
 Common option names are `custom-rendezvous-server`, `relay-server`, `api-server`, and `key`.
 
 `--option` manages main settings, not per-peer or local UI preferences. Boolean options commonly use `Y` / `N`; defaults vary. Custom-client policy may restrict changes.
-
-For `--import-config`, pass `RustDesk.toml` with `RustDesk2.toml` beside it. The destination belongs to the account running the command. Prefer `--config` for server setup.
 
 * **Installation**
 
