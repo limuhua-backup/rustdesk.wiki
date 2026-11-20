@@ -1119,7 +1119,7 @@ Then you need to re-enable these devices from the devices page on web console ma
 # URI / UNI link
 https://github.com/rustdesk/rustdesk/issues/616#issuecomment-1837468064
 
-# Command-line
+# RustDesk command-line
 
 For the desktop client on Windows, macOS, and Linux. Use `rustdesk <command>` with one primary command per invocation. Availability depends on the client version, platform, and custom-client policy.
 
@@ -1127,7 +1127,7 @@ For the desktop client on Windows, macOS, and Linux. Use `rustdesk <command>` wi
 
 On Windows, append `| more` to display command output in the terminal.
 
-## Connections
+* **Connections**
 
 Connection commands open the corresponding interface. The remote device must support and permit the requested session type.
 
@@ -1154,7 +1154,7 @@ Options used with connection commands:
 
 URI / Uni Link: [FAQ](https://github.com/rustdesk/rustdesk/wiki/FAQ#uri--uni-link).
 
-## Configuration, passwords, and ID
+* **Configuration, passwords, and ID**
 
 | Command | Admin | Description |
 | --- | --- | --- |
@@ -1173,7 +1173,7 @@ Common option names are `custom-rendezvous-server`, `relay-server`, `api-server`
 
 For `--import-config`, pass `RustDesk.toml` with `RustDesk2.toml` beside it. The destination belongs to the account running the command. Prefer `--config` for server setup.
 
-## Installation
+* **Installation**
 
 Installation and removal require appropriate system privileges.
 
