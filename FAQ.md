@@ -1119,6 +1119,70 @@ Then you need to re-enable these devices from the devices page on web console ma
 # URI / UNI link
 https://github.com/rustdesk/rustdesk/issues/616#issuecomment-1837468064
 
+# Command-line
+
+For the desktop client on Windows, macOS, and Linux. Use `rustdesk <command>` with one primary command per invocation. Availability depends on the client version, platform, and custom-client policy.
+
+**Admin** means an installed client and administrator/root privileges are required.
+
+On Windows, append `| more` to display command output in the terminal.
+
+## Connections
+
+Connection commands open the corresponding interface. The remote device must support and permit the requested session type.
+
+| Command | Description |
+| --- | --- |
+| `--connect <target>` | Open a remote desktop session. |
+| `--play <target>` | Alias for `--connect`. |
+| `--file-transfer <target>` | Open a file transfer session. |
+| `--view-camera <target>` | View the remote camera. |
+| `--terminal <target>` | Open a remote terminal. |
+| `--terminal-admin <target>` | Request a remote terminal with administrator privileges. |
+| `--port-forward <target>` | Open TCP tunneling. |
+| `--rdp <target>` | Connect through an RDP tunnel; automatic client launch uses Windows `mstsc`. |
+
+A target can be a RustDesk ID or an IP address with an optional port. Direct IP connections require direct IP access to be enabled on the remote device.
+
+Options used with connection commands:
+
+| Option | Description |
+| --- | --- |
+| `--password <password>` | Supply the remote connection password. |
+| `--relay` | Force a relay connection. |
+| `--request-approval` | Request remote approval; overrides `--password`. |
+
+URI / Uni Link: [FAQ](https://github.com/rustdesk/rustdesk/wiki/FAQ#uri--uni-link).
+
+## Configuration, passwords, and ID
+
+| Command | Admin | Description |
+| --- | --- | --- |
+| `--config <string>` | Yes | See [server configuration](https://rustdesk.com/docs/en/self-host/client-configuration/#6-use-command-line---config). |
+| `--option <name>` | Yes | Print a setting's value. |
+| `--option <name> <value>` | Yes | Set a setting; an empty value clears the saved override. |
+| `--import-config <path>` | No explicit check | Import the main TOML file and its companion, subject to timestamp checks. |
+| `--get-id` | No | Print the local RustDesk ID. |
+| `--set-id <id>` | Yes | Change the local ID, subject to server validation. |
+| `--password <password>` | Yes | Set the local permanent password when used without a connection command. |
+| `--set-unlock-pin <pin>` | Yes | Set the local settings unlock PIN. |
+
+Common option names are `custom-rendezvous-server`, `relay-server`, `api-server`, and `key`.
+
+`--option` manages main settings, not per-peer or local UI preferences. Boolean options commonly use `Y` / `N`; defaults vary. Custom-client policy may restrict changes.
+
+For `--import-config`, pass `RustDesk.toml` with `RustDesk2.toml` beside it. The destination belongs to the account running the command. Prefer `--config` for server setup.
+
+## Installation
+
+Installation and removal require appropriate system privileges.
+
+| Command | Platform | Description |
+| --- | --- | --- |
+| `--install` | Windows | Open the installation interface. |
+| `--silent-install` | Windows | See [install/upgrade from the command line](https://github.com/rustdesk/rustdesk/wiki/FAQ#installupgrade-from-command-line-on-windows). Add `printer=1` to include remote printer installation, or `printer=0` to skip it. |
+| `--uninstall` | Windows | Run the uninstall flow. |
+
 # The main interface cannot be displayed when using multiple monitors
 
 - Try modify %APPDATA%\RustDesk\config\RustDesk_local.toml by removing the line starting with wm_Main.
