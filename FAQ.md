@@ -1443,6 +1443,32 @@ You can preconfigure these options in Override Settings:
 
 You can also set password from command line `rustdesk.exe --password <password>`.
 
+# How can we set up attended access?
+
+Attended access requires the user on the controlled side to manually accept the connection request.
+
+## On the controlled side
+
+Go to `Settings` -> `Security` and select one of the following options:
+
+* `Accept sessions via both`
+* `Accept sessions via click`
+
+You can also preconfigure the approval mode in `Override Settings` when generating a custom client:
+
+* `approve-mode=password-click` — Accept sessions via both
+* `approve-mode=click` — Accept sessions via click
+
+## On the control side
+
+Select `Request approval` -> `Connect` from either the connection drop-down menu or the device card menu, as shown below.
+
+<img width="496" height="328" alt="request-approval-1" src="https://github.com/user-attachments/assets/69ab9e36-3258-4ebe-9b43-fb36f3c40238" />
+
+<img width="492" height="348" alt="request-approval-2" src="https://github.com/user-attachments/assets/5099e0b1-e006-44ac-97ce-6b35d8a850c6" />
+
+When using `Request approval`, the control side does not send a password for authentication, even if a password has already been saved for the remote device. This requires the controlled side to allow click-based approval (`Accept sessions via both` or `Accept sessions via click`).
+
 # Easy access mode
 We do not have password-less easy access mode for the time being yet. But you can implement it via preset permanent password in custom client on controlled side.
 
